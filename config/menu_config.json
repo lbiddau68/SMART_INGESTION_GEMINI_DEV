@@ -1,0 +1,110 @@
+{
+  "menu_title": "SMART Ingestion - Menu Principale",
+  "options": [
+    {
+      "id": "1",
+      "text": "Censimento Asset (Locale & GCS)",
+      "action": "run_asset_census"
+    },
+    {
+      "id": "2",
+      "text": "Genera metadati (Workflow completo)",
+      "action": "generate_metadata_workflow"
+    },
+    {
+      "id": "3",
+      "text": "Upload file dati su GCS",
+      "action": "upload_files_to_gcs_workflow"
+    },
+    {
+      "id": "4",
+      "text": "Upload metadati su GCS",
+      "action": "upload_files_to_gcs_workflow"
+    },
+    {
+      "id": "5",
+      "text": "Esegui DAG su Composer e monitora",
+      "action": "run_dag"
+    },
+    {
+      "id": "6",
+      "text": "Monitora ultima esecuzione DAG",
+      "action": "monitor_last_run_workflow"
+    },
+    {
+      "id": "7",
+      "text": "Verifica dati su BigQuery",
+      "action": "check_bigquery_data"
+    },
+    {
+      "id": "8",
+      "text": "Genera policy di accesso ai dati",
+      "action": "generate_access_policy"
+    },
+    {
+      "id": "9",
+      "text": "Genera script di policy da metadati",
+      "action": "generate_policy_from_metadata"
+    },
+    {
+      "id": "11",
+      "text": "Scansiona policy esistenti su BigQuery",
+      "action": "scan_bigquery_policies"
+    },
+    {
+      "id": "13",
+      "text": "Carica uno o più file su Google Cloud Storage",
+      "action": "upload_files_to_gcs_workflow"
+    },
+    {
+      "id": "12",
+      "text": "Modifica policy esistente su BigQuery",
+      "action": "update_existing_policy"
+    },
+    {
+      "id": "14",
+      "text": "Unisci File Dati",
+      "action": "merge_data_files"
+    },
+    {
+      "id": "15",
+      "text": "Operazioni CSV Avanzate",
+      "action": "csv_operations_menu"
+    },
+    {
+      "id": "10",
+      "text": "Autenticazione Google Cloud (esegui se hai errori)",
+      "action": "run_authentication"
+    },
+    {
+      "id": "16",
+      "text": "Test Connettività GCS (verifica configurazione)",
+      "action": "test_gcs_connectivity"
+    },
+    {
+      "id": "0",
+      "text": "Esci",
+      "action": "exit"
+    },
+    {
+      "id": "20",
+      "text": "--- Agentspace ---",
+      "action": "display_only"
+    },
+    {
+      "id": "21",
+      "text": "Elenco Data Stores Agentspace",
+      "action": "list_agentspace_datastores"
+    },
+    {
+      "id": "22",
+      "text": "Elenco Importazioni per Data Store",
+      "action": "list_agentspace_imports"
+    },
+    {
+      "id": "23",
+      "text": "Avvia Sincronizzazione Data Store",
+      "action": "run_agentspace_import"
+    }
+  ]
+}

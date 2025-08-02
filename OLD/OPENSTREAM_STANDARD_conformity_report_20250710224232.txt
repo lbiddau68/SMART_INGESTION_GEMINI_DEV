@@ -1,0 +1,47 @@
+--- Report di Conformità ---
+
+File Dati Analizzato: FILES_DATA/OPENSTREAM_STANDARD.csv
+Data Analisi: 2025-07-10 22:42:32
+
+--- Riepilogo ---
+Percentuale di Conformità: 0.00%
+Campi Corrispondenti: 0 / 25
+Campi Extra nel File Dati: 1
+Campi Mancanti nel File Dati: 25
+
+--- Dettagli Campi ---
+
+1. Campi Corrispondenti:
+  Nessuno.
+
+2. Campi Extra (presenti nei dati ma non nelle specifiche):
+  - id_scala|regione|provincia|comune|frazione|particella_top|indirizzo|civico|scala_palazzina|codice_via|id_building|coordinate_building|pop|totale_ui|stato_building|stato_scala_palazzina|data_rfc_indicativa|data_rfc_effettiva|data_rfa_indicativa|data_rfa_effettiva|data_ultima_modifica_record|data_ultima_variazione_stato_building|data_ultima_variazione_stato_scala_palazzina|id_egon_civico|id_egon_strada
+
+3. Campi Mancanti (presenti nelle specifiche ma non nei dati):
+  - civico
+  - codice_via
+  - comune
+  - coordinate_building
+  - data_rfa_effettiva
+  - data_rfa_indicativa
+  - data_rfc_effettiva
+  - data_rfc_indicativa
+  - data_ultima_modifica_record
+  - data_ultima_variazione_stato_building
+  - data_ultima_variazione_stato_scala_palazzina
+  - frazione
+  - id_building
+  - id_egon_civico
+  - id_egon_strada
+  - id_scala
+  - indirizzo
+  - particella_top
+  - pop
+  - provincia
+  - regione
+  - scala_palazzina
+  - stato_building
+  - stato_scala_palazzina
+  - totale_ui
+
+--- Fine Report ---

@@ -1,0 +1,369 @@
+=== Resoconto Analisi Business ===
+Data e ora: 2025-03-18 21:45:42
+
+Avvio generazione metadati
+Istruzioni lette correttamente.
+File compatibili: egon_of_easy_del_20250128.csv
+L'opzione --no-sif è attiva: non verrà richiesto un file SIF corrispondente
+ATTENZIONE: Nessun file SIF trovato per /Users/lucabiddau/Documents/CODE/SMART_INGESTION/FILES_DATA/egon_of_easy_del_20250128.csv, ma il controllo è stato bypassato con --no-sif
+File CSV specificato da riga di comando: /Users/lucabiddau/Documents/CODE/SMART_INGESTION/FILES_DATA/egon_of_easy_del_20250128.csv
+File selezionato: /Users/lucabiddau/Documents/CODE/SMART_INGESTION/FILES_DATA/egon_of_easy_del_20250128.csv
+ATTENZIONE: Nessun file SIF trovato per /Users/lucabiddau/Documents/CODE/SMART_INGESTION/FILES_DATA/egon_of_easy_del_20250128.csv, ma il controllo è stato bypassato con --no-sif
+ATTENZIONE: Nessun file SIF disponibile, verrà generato un metadata senza specifiche SIF
+Separatore rilevato: ';' con codifica latin-1
+Header estratto: cod_scala, cod_building_om, cod_building, cod_egon_civico, cod_egon_strada, cod_istat_regione, cod_istat_provincia, cod_istat_comune, des_frazione_comune, des_particella_toponomastica, des_indirizzo, des_num_civico, des_scala_palazzina, cod_via, des_coordinate_building, cod_pop, qta_ui, cod_stato_building, cod_stato_palazzina, dtt_snapshot
+Prime 5 righe del CSV: [["03_014_014011_8000223033_52", "", "03_014_014011_8000223033_52", "380100026135719", "38000223033", "03", "014", "014011", "NULL", "VIA", "SAN BERNARDO", "52", "NULL", "8000223033", "N46.147507_E9.796714", "SOATA", "1", "", "", ""], ["09_053_053011_8000694681_2", "", "09_053_053011_8000694681_2", "380130064377834", "38000694681", "09", "053", "053011", "NULL", "VIA", "DEL RIO PICCOLO", "2", "NULL", "8000694681", "N42.707773_E11.018981", "GRAJA", "1", "", "", ""], ["09_053_053022_8000655077_127", "", "09_053_053022_8000655077_127", "380130069744816", "38000655077", "09", "053", "053022", "BAGNOLO", "VIA", "FRATELLI ROSSELLI", "127", "NULL", "8000655077", "N42.842128_E11.624861", "GRADA", "1", "", "", ""], ["04_022_022222_8001353576_17", "", "04_022_022222_8001353576_17", "380100191440702", "38001353576", "04", "022", "022222", "NULL", "VIA", "GIOVAN BATTISTA CAVALIERI", "17", "NULL", "8001353576", "N45.923045_E11.035903", "TNABA", "5", "", "", ""], ["13_066_066067_8000634979_38/1", "", "13_066_066067_8000634979_38/1", "380600450727343", "38000634979", "13", "066", "066067", "NULL", "VIA", "BORGO", "38/1", "NULL", "8000634979", "N42.060320_E13.099654", "AQBZA", "1", "", "", ""]]
+Nessun file SIF disponibile, verranno utilizzati valori di default
+Nessun file SIF disponibile, saltato confronto con Gemini API
+Separatore corretto: ';'.
+File CSV letto in DataFrame correttamente con codifica latin-1.
+Report per colonne:
+{
+  "cod_scala": {
+    "type": "object",
+    "first_10_rows": [
+      "03_014_014011_8000223033_52",
+      "09_053_053011_8000694681_2",
+      "09_053_053022_8000655077_127",
+      "04_022_022222_8001353576_17",
+      "13_066_066067_8000634979_38/1",
+      "10_054_054024_8000642793_54",
+      "10_055_055025_8000643473_18",
+      "01_103_103026_8000395946_5",
+      "01_096_096016_8000145872_77",
+      "03_016_016006_8000163458_4"
+    ]
+  },
+  "cod_building_om": {
+    "type": "float64",
+    "first_10_rows": [
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN
+    ]
+  },
+  "cod_building": {
+    "type": "object",
+    "first_10_rows": [
+      "03_014_014011_8000223033_52",
+      "09_053_053011_8000694681_2",
+      "09_053_053022_8000655077_127",
+      "04_022_022222_8001353576_17",
+      "13_066_066067_8000634979_38/1",
+      "10_054_054024_8000642793_54",
+      "10_055_055025_8000643473_18",
+      "01_103_103026_8000395946_5",
+      "01_096_096016_8000145872_77",
+      "03_016_016006_8000163458_4"
+    ]
+  },
+  "cod_egon_civico": {
+    "type": "float64",
+    "first_10_rows": [
+      380100026135719.0,
+      380130064377834.0,
+      380130069744816.0,
+      380100191440702.0,
+      380600450727343.0,
+      380120006606674.0,
+      380100091124107.0,
+      380100055457809.0,
+      380100020281591.0,
+      380130066880565.0
+    ]
+  },
+  "cod_egon_strada": {
+    "type": "int64",
+    "first_10_rows": [
+      38000223033,
+      38000694681,
+      38000655077,
+      38001353576,
+      38000634979,
+      38000642793,
+      38000643473,
+      38000395946,
+      38000145872,
+      38000163458
+    ]
+  },
+  "cod_istat_regione": {
+    "type": "int64",
+    "first_10_rows": [
+      3,
+      9,
+      9,
+      4,
+      13,
+      10,
+      10,
+      1,
+      1,
+      3
+    ]
+  },
+  "cod_istat_provincia": {
+    "type": "int64",
+    "first_10_rows": [
+      14,
+      53,
+      53,
+      22,
+      66,
+      54,
+      55,
+      103,
+      96,
+      16
+    ]
+  },
+  "cod_istat_comune": {
+    "type": "int64",
+    "first_10_rows": [
+      14011,
+      53011,
+      53022,
+      22222,
+      66067,
+      54024,
+      55025,
+      103026,
+      96016,
+      16006
+    ]
+  },
+  "des_frazione_comune": {
+    "type": "object",
+    "first_10_rows": [
+      NaN,
+      NaN,
+      "BAGNOLO",
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN
+    ]
+  },
+  "des_particella_toponomastica": {
+    "type": "object",
+    "first_10_rows": [
+      "VIA",
+      "VIA",
+      "VIA",
+      "VIA",
+      "VIA",
+      "FRAZIONE",
+      "LOCALITA'",
+      "VIA",
+      "VIA",
+      "VIA"
+    ]
+  },
+  "des_indirizzo": {
+    "type": "object",
+    "first_10_rows": [
+      "SAN BERNARDO",
+      "DEL RIO PICCOLO",
+      "FRATELLI ROSSELLI",
+      "GIOVAN BATTISTA CAVALIERI",
+      "BORGO",
+      "CARBONESCA",
+      "PIEVELUNGA",
+      "VEGNO",
+      "CESARE VERCELLONE",
+      "CAPEDRIZZI"
+    ]
+  },
+  "des_num_civico": {
+    "type": "object",
+    "first_10_rows": [
+      "52",
+      "2",
+      "127",
+      "17",
+      "38/1",
+      "54",
+      "18",
+      "5",
+      "77",
+      "4"
+    ]
+  },
+  "des_scala_palazzina": {
+    "type": "object",
+    "first_10_rows": [
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN
+    ]
+  },
+  "cod_via": {
+    "type": "int64",
+    "first_10_rows": [
+      8000223033,
+      8000694681,
+      8000655077,
+      8001353576,
+      8000634979,
+      8000642793,
+      8000643473,
+      8000395946,
+      8000145872,
+      8000163458
+    ]
+  },
+  "des_coordinate_building": {
+    "type": "object",
+    "first_10_rows": [
+      "N46.147507_E9.796714",
+      "N42.707773_E11.018981",
+      "N42.842128_E11.624861",
+      "N45.923045_E11.035903",
+      "N42.060320_E13.099654",
+      "N43.227459_E12.624679",
+      "N42.849737_E12.143757",
+      "N46.212955_E8.320251",
+      "N45.401339_E8.093269",
+      "N45.757621_E9.548432"
+    ]
+  },
+  "cod_pop": {
+    "type": "object",
+    "first_10_rows": [
+      "SOATA",
+      "GRAJA",
+      "GRADA",
+      "TNABA",
+      "AQBZA",
+      "PGAIA",
+      "TRAFA",
+      "VBBDA",
+      "BICSA",
+      "BGAVA"
+    ]
+  },
+  "qta_ui": {
+    "type": "int64",
+    "first_10_rows": [
+      1,
+      1,
+      1,
+      5,
+      1,
+      1,
+      1,
+      4,
+      1,
+      2
+    ]
+  },
+  "cod_stato_building": {
+    "type": "float64",
+    "first_10_rows": [
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN
+    ]
+  },
+  "cod_stato_palazzina": {
+    "type": "float64",
+    "first_10_rows": [
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN
+    ]
+  },
+  "dtt_snapshot": {
+    "type": "float64",
+    "first_10_rows": [
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN
+    ]
+  }
+}
+Report distribuzione valori nulli:
++------------------------------+----------------------+------------------+
+| Colonna                      | Valori Nulli (NaN)   | Valori Pieni     |
++==============================+======================+==================+
+| cod_scala                    | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| cod_building_om              | 762313 (100.00%)     | 0 (0.00%)        |
++------------------------------+----------------------+------------------+
+| cod_building                 | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| cod_egon_civico              | 25970 (3.41%)        | 736343 (96.59%)  |
++------------------------------+----------------------+------------------+
+| cod_egon_strada              | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| cod_istat_regione            | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| cod_istat_provincia          | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| cod_istat_comune             | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| des_frazione_comune          | 582575 (76.42%)      | 179738 (23.58%)  |
++------------------------------+----------------------+------------------+
+| des_particella_toponomastica | 579 (0.08%)          | 761734 (99.92%)  |
++------------------------------+----------------------+------------------+
+| des_indirizzo                | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| des_num_civico               | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| des_scala_palazzina          | 751328 (98.56%)      | 10985 (1.44%)    |
++------------------------------+----------------------+------------------+
+| cod_via                      | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| des_coordinate_building      | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| cod_pop                      | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| qta_ui                       | 0 (0.00%)            | 762313 (100.00%) |
++------------------------------+----------------------+------------------+
+| cod_stato_building           | 762313 (100.00%)     | 0 (0.00%)        |
++------------------------------+----------------------+------------------+
+| cod_stato_palazzina          | 762313 (100.00%)     | 0 (0.00%)        |
++------------------------------+----------------------+------------------+
+| dtt_snapshot                 | 762313 (100.00%)     | 0 (0.00%)        |
++------------------------------+----------------------+------------------+
+Dataset BigQuery specificato da riga di comando: bq_edlgcp_od_competitors
+Nel metadata: separatore mantenuto come ';'.
+File JSON dei metadati generato in: /Users/lucabiddau/Documents/CODE/SMART_INGESTION/egon_of_easy_del.metadata.json

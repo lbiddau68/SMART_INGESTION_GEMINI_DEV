@@ -1,0 +1,46 @@
+{
+  "agent": {
+    "name": "SMART_INGESTION_AUTOMATED_AGENT",
+    "version": "1.0.0",
+    "description": "Automated agent for SMART_INGESTION_GEMINI workflow",
+    
+    "workflow": {
+      "enable_dry_run": false,
+      "timeout_minutes": 30,
+      "retry_attempts": 3,
+      "retry_delay_seconds": 10
+    },
+    
+    "gcs": {
+      "enable_upload": true,
+      "validate_before_upload": true,
+      "cleanup_temp_files": true
+    },
+    
+    "bigquery": {
+      "enable_checks": true,
+      "validate_schema": true,
+      "partition_check": true
+    },
+    
+    "composer": {
+      "enable_dag_trigger": true,
+      "monitor_dag_execution": true,
+      "dag_timeout_minutes": 60
+    },
+    
+    "logging": {
+      "level": "INFO",
+      "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+      "file_logging": true,
+      "console_logging": true
+    },
+    
+    "reporting": {
+      "generate_json_report": true,
+      "generate_csv_summary": false,
+      "send_email_notification": false,
+      "email_recipients": []
+    }
+  }
+}

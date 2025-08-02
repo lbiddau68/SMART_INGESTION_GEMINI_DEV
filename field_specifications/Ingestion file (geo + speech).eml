@@ -1,0 +1,2358 @@
+Received: from DBAPR07MB7015.eurprd07.prod.outlook.com (2603:10a6:10:196::20)
+ by GV2PR07MB9034.eurprd07.prod.outlook.com with HTTPS; Mon, 4 Nov 2024
+ 17:00:52 +0000
+Received: from PAWPR07MB9299.eurprd07.prod.outlook.com (2603:10a6:102:2f1::6)
+ by DBAPR07MB7015.eurprd07.prod.outlook.com (2603:10a6:10:196::20) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8114.20; Mon, 4 Nov
+ 2024 17:00:50 +0000
+Received: from PAWPR07MB9299.eurprd07.prod.outlook.com
+ ([fe80::9ebb:144d:b2f7:49a]) by PAWPR07MB9299.eurprd07.prod.outlook.com
+ ([fe80::9ebb:144d:b2f7:49a%4]) with mapi id 15.20.8114.028; Mon, 4 Nov 2024
+ 17:00:50 +0000
+From: Zara Daniele <daniele.zara@telecomitalia.it>
+To: Biddau Luca <luca.biddau@telecomitalia.it>, Brizi Roberta
+	<roberta.brizi@telecomitalia.it>
+CC: Trinca Stefania <stefania.trinca@telecomitalia.it>
+Subject: Ingestion file (geo + speech)
+Thread-Topic: Ingestion file (geo + speech)
+Thread-Index: AQHbLtsaVLK8nviBsk2yEq+g9comsg==
+X-MS-Exchange-MessageSentRepresentingType: 1
+Date: Mon, 4 Nov 2024 18:00:50 +0100
+Message-ID:
+	<PAWPR07MB929984775A6526669DFC42D9E0512@PAWPR07MB9299.eurprd07.prod.outlook.com>
+References:
+	<PA4PR07MB745318A12A636FF73DC67CD29A432@PA4PR07MB7453.eurprd07.prod.outlook.com>
+ <PAWPR07MB9299B1FF1430D377A0140A13E04B2@PAWPR07MB9299.eurprd07.prod.outlook.com>
+ <PAWPR07MB9299CF6482CF2B5FDB262A3FE0542@PAWPR07MB9299.eurprd07.prod.outlook.com>
+ <PAWPR07MB92994058B2A98D54204BAAE1E0512@PAWPR07MB9299.eurprd07.prod.outlook.com>
+ <GV2PR07MB9034D16C0AE39B19459BB38C86512@GV2PR07MB9034.eurprd07.prod.outlook.com>
+In-Reply-To:
+	<GV2PR07MB9034D16C0AE39B19459BB38C86512@GV2PR07MB9034.eurprd07.prod.outlook.com>
+Accept-Language: en-US
+Content-Language: en-US
+X-MS-Exchange-Organization-AuthMechanism: 04
+X-MS-Exchange-Organization-AuthSource: PAWPR07MB9299.eurprd07.prod.outlook.com
+X-MS-Has-Attach: yes
+X-MS-Exchange-Organization-Network-Message-Id:
+	938322a8-911d-4706-fd2d-08dcfcf23c20
+X-MS-TNEF-Correlator:
+X-MS-Exchange-Organization-RecordReviewCfmType: 0
+msip_labels:
+	MSIP_Label_d6986fb0-3baa-42d2-89d5-89f9b25e6ac9_ActionId=f31e62af-166d-486b-8ef1-a624808a3d13;MSIP_Label_d6986fb0-3baa-42d2-89d5-89f9b25e6ac9_ContentBits=0;MSIP_Label_d6986fb0-3baa-42d2-89d5-89f9b25e6ac9_Enabled=true;MSIP_Label_d6986fb0-3baa-42d2-89d5-89f9b25e6ac9_Method=Standard;MSIP_Label_d6986fb0-3baa-42d2-89d5-89f9b25e6ac9_Name=Uso
+ Interno;MSIP_Label_d6986fb0-3baa-42d2-89d5-89f9b25e6ac9_SetDate=2024-10-21T12:24:37Z;MSIP_Label_d6986fb0-3baa-42d2-89d5-89f9b25e6ac9_SiteId=6815f468-021c-48f2-a6b2-d65c8e979dfb;
+x-ms-publictraffictype: Email
+x-forefront-antispam-report:
+	CIP:255.255.255.255;CTRY:;LANG:it;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:PAWPR07MB9299.eurprd07.prod.outlook.com;PTR:;CAT:NONE;SFS:(13230040)(366016)(8096899003)(41050700001);DIR:INT;
+x-microsoft-antispam: BCL:0;ARA:13230040|366016|8096899003|41050700001;
+authentication-results: dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=telecomitalia.it;
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(910001)(944506478)(944626604)(920097)(425001)(930097)(140003);
+X-Microsoft-Antispam-Message-Info:
+	cFqzMjZqZfTO5nUnZYF/odiEKMAfUKBOA5ZHK4dTW3p5N5Y8POW2Srzw6RyNrsKE09PMPA9xjR7OkjjaOZjVFS+/793EpxtNwdfJBKprxSgSCMioB2SEkEinVCXihaDYnIOnqAnTmV4lcYEaUFk8H2zgYdrlowuzlLEe+reLnlJK7pQ+vjj++CwVkcMaa6AaD0yNJDOpMoSop3x0BYRQaqS7ANH7VPInEam7vZaw4wZc3jdVTyTfmqidXYH0GBUDiVS1fgCpjUDPjohEQCCdvf13XvY7IaGyFzdodTYdLYwojzcEkmb9ek0Ay5IUYGvYi2Yg0KtelTu9Qlq5qScqZsYdiXCRdtTEA5bGULmlhYoBnXGMtIvttFKJhzIjB5NXTa9aEWJYqBThoy85WSw+WQ1a+Ml5OkCRruTf8H2jiHfgE1m7R7lgojRTenAoRSlt12x0f+t1j6NoV3ETDG54Ha3Gz4j+adltG650npg6P5tPkT5VNKnHo7OqWAq/gPhAknLOmH4Hk6ijDXosUdZvMc4BTnZAYp355NnQeucDxqB/CRxviEyz/f3Rf0HOcnkkM/Kewtn2HF5WChKUqv0YiNz65mLdWW8vMCmxhOuI12+Q6jzuxgS/TS4jAvQlYVSEBSEN8/j67OjimBqf2/oEzmU6zZArx7b/k1g6e5gXpX76tg71hvuv0ouKUToe+rI+AmLDtzp5tYT2OmSGJuMBZ/BJNrWlYDhBvVAO2duEumXwJMe7sB83XsJf60gOdMfgxpjcT5KL/z/wBHu+tEjHQTFdhnt55BCi/zQbr8sIlPpF87K6jhQGnXhmfYRNXQVxNHNO7bIfPfx36/hbfeNJgg==
+Content-Type: multipart/related;
+	boundary="_004_PAWPR07MB929984775A6526669DFC42D9E0512PAWPR07MB9299eurp_";
+	type="multipart/alternative"
+MIME-Version: 1.0
+
+--_004_PAWPR07MB929984775A6526669DFC42D9E0512PAWPR07MB9299eurp_
+Content-Type: multipart/alternative;
+	boundary="_000_PAWPR07MB929984775A6526669DFC42D9E0512PAWPR07MB9299eurp_"
+
+--_000_PAWPR07MB929984775A6526669DFC42D9E0512PAWPR07MB9299eurp_
+Content-Type: text/plain; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+
+
+Ciao Roberta e Luca,
+
+come condiviso abbiamo caricato nel bucket della smart ingestion i seguenti=
+ file:
+
+*       EGON_FIBERCOP_GOLD_20241030.csv
+*       EGON_FIBERCOP_H_20241030.csv
+*       EGON_OF_EASY_DEL_20241030.csv
+*       co_fix_speech_training_set.csv
+*       speech_recording_parameter.csv
+
+
+
+Seguendo il processo abbiamo provveduto anche ad allegare i metadati.
+
+
+
+Per comodit=E0, o qualora non si volesse procedere con la smart, abbiamo ca=
+ricato nel seguente percorso di rete  Parametriche - smart ingestion<https:=
+//telecomitalia.sharepoint.com/:f:/r/sites/DODLP-DataEngineering-ITEnterpri=
+seLake/Shared%20Documents/Parametriche%20-%20smart%20ingestion?csf=3D1&web=
+=3D1&e=3Dh4Ukb1>
+
+anche una versione 'ridotta' dei metadati dove trovate anche le descrizioni=
+ funzionali delle singole colonne.
+
+
+
+Per semplicit=E0 di lettura riporto qui il tracciato, alcune info e link:
+
+
+
+
+
+
+
+
+
+1.      EGON_FIBERCOP_H ( EGON_FIBERCOP_H<https://telecomitalia.sharepoint.=
+com/:f:/r/sites/DODLP-DataEngineering-ITEnterpriseLake/Shared%20Documents/P=
+arametriche%20-%20smart%20ingestion/EGON_FIBERCOP_H?csf=3D1&web=3D1&e=3DCr4=
+Pxx> )
+
+
+
+   *    Descrizione: in questa tabella sono presenti i codici egon che rapp=
+resentano il perimetro della copertura di fibercop in tecnologia H al 2028.=
+ anno_coper indica l'anno di copertura a partire dal 2022, quindi: 1 =3D 20=
+23, 2=3D 2024 etc etc. Non =E8 possibile ricondurre il tracciato di questa =
+tabella a strutture gi=E0 esistenti.
+
+
+
+   *    Tracciato: CODICE_EGON (number) --> codice egon di riferimento
+
+                             ANNO_COPER (number) --> anno di copertura a pa=
+rtire dal 2022 (1=3D2023, 2=3D2024..etc etc)
+
+
+
+
+
+CODICE_EGON
+
+ANNO_COPER
+
+380100000000001
+
+1
+
+380100000000007
+
+1
+
+380100000000013
+
+1
+
+380100000000019
+
+4
+
+380100000000025
+
+4
+
+
+
+   *    Campi da anonimizzare: CODICE_EGON
+   *    Fonte: Fibercop
+   *    Frequenza: UT
+
+
+
+2.      EGON_FIBERCOP_GOLD ( EGON_FIBERCOP_GOLD<https://telecomitalia.share=
+point.com/:f:/r/sites/DODLP-DataEngineering-ITEnterpriseLake/Shared%20Docum=
+ents/Parametriche%20-%20smart%20ingestion/EGON_FIBERCOP_GOLD?csf=3D1&web=3D=
+1&e=3DL2P4BZ>)
+
+
+
+   *    Descrizione: In questa tabella sono presenti i civici in copertura =
+fibercop caratterizzati da un alto potenziale di installazione fibra, ossia=
+ quei civici con alta possibilit=E0 di esito positivo. Aggiornamento a otto=
+bre 24
+
+
+
+   *    Tracciato:    PROVINCIA (string),
+
+                         COMUNE (string),
+
+                         ISTAT_COMUNE (number),
+
+                         CODICE_EGON_CIVICO (number),
+
+                         COD_TOPONOMASTICA (string)
+
+
+
+PROVINCIA
+
+COMUNE
+
+ISTAT_COMUNE
+
+CODICE_EGON_CIVICO
+
+COD_TOPONOMASTICA
+
+GENOVA
+
+GENOVA
+
+7010025
+
+380100002967787
+
+10_25_10013_9
+
+GENOVA
+
+GENOVA
+
+7010025
+
+380100002998693
+
+10_25_10144_4
+
+GENOVA
+
+GENOVA
+
+7010025
+
+380100002579299
+
+10_25_10213_21
+
+GENOVA
+
+GENOVA
+
+7010025
+
+380100002584537
+
+10_25_10244_13
+
+GENOVA
+
+GENOVA
+
+7010025
+
+380100002596507
+
+10_25_10349_17
+
+
+
+   *    Campi da anonimizzare: CODICE_EGON_CIVICO
+   *    Fonte: Fibercop
+   *    Frequenza: sporadica
+
+
+
+3.      EGON_OF_EASY_DEL  ( EGON_OF_EASY_DEL<https://telecomitalia.sharepoi=
+nt.com/:f:/r/sites/DODLP-DataEngineering-ITEnterpriseLake/Shared%20Document=
+s/Parametriche%20-%20smart%20ingestion/EGON_OF_EASY_DEL?csf=3D1&web=3D1&e=
+=3D0JqtKC>)
+
+
+
+   *    Descrizione: In questa tabella sono presenti i civici in copertura =
+OpenFiber caratterizzati da un alto potenziale di installazione fibra, ossi=
+a quei civici con alta possibilit=E0 di esito positivo. Aggiornamento a ott=
+obre 24
+   *    Tracciato: cod_scala (string),
+                         cod_building_om (string),
+
+                         cod_building (string),
+
+                        cod_egon_civico (number),
+
+                        cod_egon_strada (number),
+
+                        cod_istat_regione (number),
+
+                        cod_istat_provincia (number),
+
+                        cod_istat_comune (number),
+
+                        des_frazione_comune (string),
+
+                        des_particella_toponomastica (string),
+
+                        des_indirizzo (string),
+
+                         des_num_civico (number),
+
+                        des_scala_palazzina (string),
+
+                        cod_via (number),
+
+                        des_coordinate_building (string),
+
+                        cod_pop (string),
+
+                        qta_ui (number),
+
+                        cod_stato_building (number),
+
+                        cod_stato_palazzina (number),
+
+          dtt_snapshot (date)
+
+cod_scala
+
+cod_building_om
+
+cod_building
+
+cod_egon_civico
+
+cod_egon_strada
+
+cod_istat_regione
+
+cod_istat_provincia
+
+cod_istat_comune
+
+des_frazione_comune
+
+des_particella_toponomastica
+
+des_indirizzo
+
+des_num_civico
+
+des_scala_palazzina
+
+cod_via
+
+des_coordinate_building
+
+cod_pop
+
+qta_ui
+
+cod_stato_building
+
+cod_stato_palazzina
+
+dtt_snapshot
+
+13_066_066060_8000635530_26
+
+13_066_066060_8000635530_26
+
+13_066_066060_8000635530_26
+
+380100089423275
+
+38000635530
+
+13
+
+66
+
+66060
+
+NULL
+
+VIA
+
+ROMA
+
+26
+
+NULL
+
+8000635530
+
+N42.327464_E13.757592
+
+AQBVA
+
+2
+
+102
+
+102
+
+28/06/2024
+
+03_018_018023_8000104792_8
+
+03_018_018023_8000104792_8
+
+03_018_018023_8000104792_8
+
+380100015143557
+
+38000104792
+
+3
+
+18
+
+18023
+
+BOTTARONE
+
+VIA
+
+DON GIOVANNI MINZONI
+
+8
+
+NULL
+
+8000104792
+
+N45.086378_E9.112190
+
+PVBFA
+
+2
+
+102
+
+102
+
+31/05/2024
+
+11_109_109017_8000687655_5
+
+11_109_109017_8000687655_5
+
+11_109_109017_8000687655_5
+
+380100100291519
+
+38000687655
+
+11
+
+109
+
+109017
+
+NULL
+
+VIA
+
+SOLFERINO
+
+5
+
+NULL
+
+8000687655
+
+N43.131426_E13.534550
+
+FMBNA
+
+1
+
+102
+
+102
+
+18/01/2024
+
+01_096_096033_8000391360_22
+
+01_096_096033_8000391360_22
+
+01_096_096033_8000391360_22
+
+380100054763999
+
+38000391360
+
+1
+
+96
+
+96033
+
+NULL
+
+VIA
+
+MONDALFORNO SUPERIORE
+
+22
+
+NULL
+
+8000391360
+
+N45.624495_E8.180035
+
+BIAYA
+
+1
+
+102
+
+102
+
+31/05/2024
+
+09_051_051007_8001299943_146
+
+09_051_051007_8001299943_146
+
+09_051_051007_8001299943_146
+
+380100191198590
+
+38001299943
+
+9
+
+51
+
+51007
+
+NULL
+
+VIA
+
+CASATO
+
+146
+
+NULL
+
+8001299943
+
+N43.617005_E12.002341
+
+ARALA
+
+1
+
+102
+
+102
+
+18/01/2024
+
+
+
+   *    Campi da anonimizzare: cod_egon_civico , cod_egon_strada, des_parti=
+cella_toponomastica, des_indirizzo, des_num_civico, des_coordinate_building
+   *    Fonte: OpenFiber
+   *    Frequenza: sporadica
+
+
+
+4.      speech_recording_parameter   speech_recording_parameter<https://tel=
+ecomitalia.sharepoint.com/:f:/r/sites/DODLP-DataEngineering-ITEnterpriseLak=
+e/Shared%20Documents/Parametriche%20-%20smart%20ingestion/speech_recording_=
+parameter?csf=3D1&web=3D1&e=3DQFlOcU>
+
+
+
+   *    Descrizione: In questa tabella sono presenti i parametri che servir=
+anno ai modelli di generative AI per il progetto di speech recording
+   *    Tracciato:
+
+   Sentiment (string): dizionario con riferimento ai parametri del modello =
+di sentiment
+
+   Summarization (string): dizionario con riferimento ai parametri del mode=
+llo di summarization
+
+   Inference (string): dizionario con riferimento ai parametri del modello =
+di inferenza
+
+   fine_tuning_parameters(string): dizionario con riferimento ai parametri =
+del modello fine tunato
+
+   Ambito(string): ambito di riferimento (co_fix, co_mob, etc..)
+
+   flg_ambito(integer): flag dicotomico per indicare se l'ambito =E8 da uti=
+lizzare o tenere silente
+
+   *    Frequenza: sporadica
+
+
+
+
+
+5.      co_fix_speech_training_set  co_fix_speech_training_set<https://tele=
+comitalia.sharepoint.com/:f:/r/sites/DODLP-DataEngineering-ITEnterpriseLake=
+/Shared%20Documents/Parametriche%20-%20smart%20ingestion/co_fix_speech_trai=
+ning_set?csf=3D1&web=3D1&e=3DZ717Tv>
+
+
+
+   *    Descrizione: In questa tabella sono presenti le conversazioni con i=
+ relativi topic associati, che serviranno ai modelli di generative AI per l=
+'addestramento
+
+
+
+   *    Tracciato:
+
+   Summarization (string): rielaborazione sintetizzata e summarizzata della=
+ conversazione
+
+   Topic (string): topic associato alla conversazione
+
+
+
+   *    Frequenza: sporadica
+
+
+
+
+
+   Sentiamoci per qualsiasi cosa
+
+
+
+   Daniele e Stefania
+
+   Gruppo TIM - Uso Interno - Tutti i diritti riservati.
+
+
+
+   Gruppo TIM - Uso Interno - Tutti i diritti riservati.
+
+
+   Gruppo TIM - Uso Interno - Tutti i diritti riservati.
+
+
+
+--_000_PAWPR07MB929984775A6526669DFC42D9E0512PAWPR07MB9299eurp_
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Diso-8859-=
+1">
+<meta name=3D"Generator" content=3D"Microsoft Word 15 (filtered medium)">
+<!--[if !mso]><style>v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style><![endif]--><style><!--
+/* Font Definitions */
+@font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"TIM Sans";
+	panose-1:2 2 5 3 4 6 2 6 5 3;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{mso-style-priority:34;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+span.MsoSmartlink
+	{mso-style-priority:99;
+	color:blue;
+	background:#F3F2F1;
+	text-decoration:underline;}
+span.EmailStyle23
+	{mso-style-type:personal-reply;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-size:10.0pt;
+	mso-ligatures:none;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:70.85pt 2.0cm 2.0cm 2.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+/* List Definitions */
+@list l0
+	{mso-list-id:410547800;
+	mso-list-type:hybrid;
+	mso-list-template-ids:1242459590 292432656 68157443 68157445 68157441 6815=
+7443 68157445 68157441 68157443 68157445;}
+@list l0:level1
+	{mso-level-start-at:0;
+	mso-level-number-format:bullet;
+	mso-level-text:-;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-fareast-font-family:Calibri;}
+@list l0:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0A7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0A7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l0:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Symbol;}
+@list l0:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:"Courier New";}
+@list l0:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0A7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	font-family:Wingdings;}
+@list l1
+	{mso-list-id:1880048804;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-1090615852 -1021442992 68157465 68157467 68157455 6=
+8157465 68157467 68157455 68157465 68157467;}
+@list l1:level1
+	{mso-level-text:"%1\)";
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	mso-ansi-font-weight:bold;}
+@list l1:level2
+	{mso-level-number-format:alpha-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level3
+	{mso-level-number-format:roman-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:right;
+	text-indent:-9.0pt;}
+@list l1:level4
+	{mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level5
+	{mso-level-number-format:alpha-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level6
+	{mso-level-number-format:roman-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:right;
+	text-indent:-9.0pt;}
+@list l1:level7
+	{mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level8
+	{mso-level-number-format:alpha-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1:level9
+	{mso-level-number-format:roman-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:right;
+	text-indent:-9.0pt;}
+ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext=3D"edit" spidmax=3D"1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext=3D"edit">
+<o:idmap v:ext=3D"edit" data=3D"1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang=3D"IT" link=3D"#0563C1" vlink=3D"#954F72" style=3D"word-wrap:bre=
+ak-word">
+<div class=3D"WordSection1">
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class=3D"MsoNormal">Ciao Roberta e Luca,<o:p></o:p></p>
+<p class=3D"MsoNormal">come condiviso abbiamo caricato nel bucket della sma=
+rt ingestion i seguenti file:<o:p></o:p></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level1 =
+lfo1">EGON_FIBERCOP_GOLD_20241030.csv<o:p></o:p></li><li class=3D"MsoListPa=
+ragraph" style=3D"margin-left:0cm;mso-list:l0 level1 lfo1">EGON_FIBERCOP_H_=
+20241030.csv<o:p></o:p></li><li class=3D"MsoListParagraph" style=3D"margin-=
+left:0cm;mso-list:l0 level1 lfo1">EGON_OF_EASY_DEL_20241030.csv<o:p></o:p><=
+/li><li class=3D"MsoNormal" style=3D"mso-margin-top-alt:auto;mso-margin-bot=
+tom-alt:auto;mso-list:l0 level1 lfo1">
+<span lang=3D"EN-US" style=3D"mso-ligatures:none;mso-fareast-language:IT">c=
+o_fix_speech_training_set.csv<o:p></o:p></span></li><li class=3D"MsoNormal"=
+ style=3D"mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;mso-list:l0 le=
+vel1 lfo1">
+<span style=3D"mso-ligatures:none;mso-fareast-language:IT">speech_recording=
+_parameter.csv<o:p></o:p></span></li></ul>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class=3D"MsoNormal">Seguendo il processo abbiamo provveduto anche ad all=
+egare i metadati.<o:p></o:p></p>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class=3D"MsoNormal">Per comodit=E0, o qualora non si volesse procedere c=
+on la smart, abbiamo caricato nel seguente percorso di rete
+<a href=3D"https://telecomitalia.sharepoint.com/:f:/r/sites/DODLP-DataEngin=
+eering-ITEnterpriseLake/Shared%20Documents/Parametriche%20-%20smart%20inges=
+tion?csf=3D1&amp;web=3D1&amp;e=3Dh4Ukb1">
+<span class=3D"MsoSmartlink"><span style=3D"mso-ligatures:none"><img border=
+=3D"0" width=3D"16" height=3D"16" style=3D"width:.1666in;height:.1666in" id=
+=3D"Picture_x0020_1" src=3D"cid:image001.png@01DB2EE2.CFD65B60" alt=3D"&#82=
+03;Folder icon"></span>&nbsp;Parametriche - smart ingestion</span></a><span=
+ style=3D"mso-ligatures:none;mso-fareast-language:IT"><o:p></o:p></span></p=
+>
+<p class=3D"MsoNormal">anche una versione &#8216;ridotta&#8217; dei metadat=
+i dove trovate anche le descrizioni funzionali delle singole colonne.<o:p><=
+/o:p></p>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class=3D"MsoNormal">Per semplicit=E0 di lettura riporto qui il tracciato=
+, alcune info e link:<o:p></o:p></p>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<ol style=3D"margin-top:0cm" start=3D"1" type=3D"1">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l1 level1 =
+lfo2"><b>EGON_FIBERCOP_H (</b><a href=3D"https://telecomitalia.sharepoint.c=
+om/:f:/r/sites/DODLP-DataEngineering-ITEnterpriseLake/Shared%20Documents/Pa=
+rametriche%20-%20smart%20ingestion/EGON_FIBERCOP_H?csf=3D1&amp;web=3D1&amp;=
+e=3DCr4Pxx"><span class=3D"MsoSmartlink"><span style=3D"mso-ligatures:none"=
+><img border=3D"0" width=3D"16" height=3D"16" style=3D"width:.1666in;height=
+:.1666in" id=3D"_x0000_i1029" src=3D"cid:image001.png@01DB2EE2.CFD65B60" al=
+t=3D"&#8203;Folder icon"></span>
+ EGON_FIBERCOP_H</span></a> )<span style=3D"mso-ligatures:none;mso-fareast-=
+language:IT"><o:p></o:p></span></li></ol>
+<p class=3D"MsoListParagraph"><b><o:p>&nbsp;</o:p></b></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b>Descrizione</b>: in questa tabella sono presenti i codici egon che=
+ rappresentano il perimetro della copertura di fibercop in tecnologia H al =
+2028. anno_coper indica l&#8217;anno di copertura
+ a partire dal 2022, quindi: 1 =3D 2023, 2=3D 2024 etc etc. Non =E8 possibi=
+le ricondurre il tracciato di questa tabella a strutture gi=E0 esistenti.
+<b><o:p></o:p></b></li></ul>
+</ul>
+<p class=3D"MsoListParagraph"><b><o:p>&nbsp;</o:p></b></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b>Tracciato</b>: CODICE_EGON (number)
+<span style=3D"font-family:Wingdings">=E0</span> codice egon di riferimento=
+<o:p></o:p></li></ul>
+</ul>
+<p class=3D"MsoNormal" style=3D"margin-left:18.0pt">&nbsp; &nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ANNO_COPER (number)
+<span style=3D"font-family:Wingdings">=E0</span> anno di copertura a partir=
+e dal 2022 (1=3D2023, 2=3D2024..etc etc)<o:p></o:p></p>
+<p class=3D"MsoNormal" style=3D"margin-left:18.0pt"><o:p>&nbsp;</o:p></p>
+<p class=3D"MsoNormal" style=3D"margin-left:18.0pt"><o:p>&nbsp;</o:p></p>
+<table class=3D"MsoNormalTable" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" width=3D"217" style=3D"width:162.75pt;margin-left:154.8pt;border-col=
+lapse:collapse">
+<tbody>
+<tr style=3D"height:14.4pt">
+<td width=3D"121" nowrap=3D"" valign=3D"bottom" style=3D"width:91.0pt;borde=
+r:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">CODICE_EGON<o:p></o:p></span></b></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.75pt;borde=
+r:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:14.4pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">ANNO_COPER<o:p></o:p></span></b></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"121" nowrap=3D"" valign=3D"bottom" style=3D"width:91.0pt;borde=
+r-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000000000=
+01<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">1<o:p></o:p><=
+/span></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"121" nowrap=3D"" valign=3D"bottom" style=3D"width:91.0pt;borde=
+r-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000000000=
+07<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">1<o:p></o:p><=
+/span></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"121" nowrap=3D"" valign=3D"bottom" style=3D"width:91.0pt;borde=
+r-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000000000=
+13<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">1<o:p></o:p><=
+/span></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"121" nowrap=3D"" valign=3D"bottom" style=3D"width:91.0pt;borde=
+r-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000000000=
+19<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">4<o:p></o:p><=
+/span></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"121" nowrap=3D"" valign=3D"bottom" style=3D"width:91.0pt;borde=
+r:solid windowtext 1.0pt;border-top:none;padding:0cm 3.5pt 0cm 3.5pt;height=
+:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000000000=
+25<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.75pt;borde=
+r-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">4<o:p></o:p><=
+/span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p class=3D"MsoListParagraph"><b><o:p>&nbsp;</o:p></b></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b>Campi da anonimizzare</b>:
+<b><span style=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">C=
+ODICE_EGON</span></b><o:p></o:p></li><li class=3D"MsoListParagraph" style=
+=3D"margin-left:0cm;mso-list:l0 level2 lfo1"><b>Fonte: Fibercop<o:p></o:p><=
+/b></li><li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0=
+ level2 lfo1"><b>Frequenza</b>: UT<o:p></o:p></li></ul>
+</ul>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<ol style=3D"margin-top:0cm" start=3D"2" type=3D"1">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l1 level1 =
+lfo2"><b><span lang=3D"EN-US">EGON_FIBERCOP_GOLD (</span></b><a href=3D"htt=
+ps://telecomitalia.sharepoint.com/:f:/r/sites/DODLP-DataEngineering-ITEnter=
+priseLake/Shared%20Documents/Parametriche%20-%20smart%20ingestion/EGON_FIBE=
+RCOP_GOLD?csf=3D1&amp;web=3D1&amp;e=3DL2P4BZ"><span class=3D"MsoSmartlink">=
+<span lang=3D"EN-US" style=3D"mso-ligatures:none"><img border=3D"0" width=
+=3D"16" height=3D"16" style=3D"width:.1666in;height:.1666in" id=3D"Picture_=
+x0020_2" src=3D"cid:image001.png@01DB2EE2.CFD65B60" alt=3D"&#8203;Folder ic=
+on"></span></span><span class=3D"MsoSmartlink"><span lang=3D"EN-US">
+ EGON_FIBERCOP_GOLD</span></span></a><span lang=3D"EN-US">)</span><span lan=
+g=3D"EN-US" style=3D"mso-ligatures:none;mso-fareast-language:IT"><o:p></o:p=
+></span></li></ol>
+<p class=3D"MsoNormal"><b><span lang=3D"EN-US"><o:p>&nbsp;</o:p></span></b>=
+</p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b>Descrizione: I</b>n questa tabella sono presenti i civici in coper=
+tura fibercop caratterizzati da un alto potenziale di installazione fibra, =
+ossia quei civici con alta possibilit=E0
+ di esito positivo. Aggiornamento a ottobre 24<b><o:p></o:p></b></li></ul>
+</ul>
+<p class=3D"MsoListParagraph" style=3D"margin-left:72.0pt"><b><o:p>&nbsp;</=
+o:p></b></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b>Tracciato:&nbsp;&nbsp;&nbsp;
+</b>PROVINCIA (string), <b><o:p></o:p></b></li></ul>
+</ul>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COMUNE (string),
+<o:p></o:p></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ISTAT_COMUNE (number),
+<o:p></o:p></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CODICE_EGON_CIVICO (number),
+<o:p></o:p></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COD_TOPONOMASTICA (string)<o:p></o=
+:p></p>
+<p class=3D"MsoNormal" style=3D"margin-left:34.8pt"><o:p>&nbsp;</o:p></p>
+<table class=3D"MsoNormalTable" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" width=3D"857" style=3D"width:642.65pt;margin-left:151.2pt;border-col=
+lapse:collapse">
+<tbody>
+<tr style=3D"height:14.4pt">
+<td width=3D"163" nowrap=3D"" valign=3D"bottom" style=3D"width:122.0pt;bord=
+er:solid windowtext 1.0pt;border-right:none;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:14.4pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">PROVINCIA<o:p></o:p></span></b></p>
+</td>
+<td width=3D"251" nowrap=3D"" valign=3D"bottom" style=3D"width:188.0pt;bord=
+er:solid windowtext 1.0pt;border-right:none;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:14.4pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">COMUNE<o:p></o:p></span></b></p>
+</td>
+<td width=3D"108" nowrap=3D"" valign=3D"bottom" style=3D"width:80.85pt;bord=
+er:solid windowtext 1.0pt;border-right:none;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:14.4pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">ISTAT_COMUNE<o:p></o:p></span></b></p>
+</td>
+<td width=3D"148" nowrap=3D"" valign=3D"bottom" style=3D"width:110.8pt;bord=
+er:solid windowtext 1.0pt;border-right:none;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:14.4pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">CODICE_EGON_CIVICO<o:p></o:p></span></b></p>
+</td>
+<td width=3D"188" nowrap=3D"" valign=3D"bottom" style=3D"width:141.0pt;bord=
+er:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">COD_TOPONOMASTICA<o:p></o:p></span></b></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"163" nowrap=3D"" valign=3D"bottom" style=3D"width:122.0pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"251" nowrap=3D"" valign=3D"bottom" style=3D"width:188.0pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"108" nowrap=3D"" valign=3D"bottom" style=3D"width:80.85pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">7010025<o:p><=
+/o:p></span></p>
+</td>
+<td width=3D"148" nowrap=3D"" valign=3D"bottom" style=3D"width:110.8pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000029677=
+87<o:p></o:p></span></p>
+</td>
+<td width=3D"188" nowrap=3D"" valign=3D"bottom" style=3D"width:141.0pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">10_25_10013_9<o:p></o:p></span></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"163" nowrap=3D"" valign=3D"bottom" style=3D"width:122.0pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"251" nowrap=3D"" valign=3D"bottom" style=3D"width:188.0pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"108" nowrap=3D"" valign=3D"bottom" style=3D"width:80.85pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">7010025<o:p><=
+/o:p></span></p>
+</td>
+<td width=3D"148" nowrap=3D"" valign=3D"bottom" style=3D"width:110.8pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000029986=
+93<o:p></o:p></span></p>
+</td>
+<td width=3D"188" nowrap=3D"" valign=3D"bottom" style=3D"width:141.0pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">10_25_10144_4<o:p></o:p></span></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"163" nowrap=3D"" valign=3D"bottom" style=3D"width:122.0pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"251" nowrap=3D"" valign=3D"bottom" style=3D"width:188.0pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"108" nowrap=3D"" valign=3D"bottom" style=3D"width:80.85pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">7010025<o:p><=
+/o:p></span></p>
+</td>
+<td width=3D"148" nowrap=3D"" valign=3D"bottom" style=3D"width:110.8pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000025792=
+99<o:p></o:p></span></p>
+</td>
+<td width=3D"188" nowrap=3D"" valign=3D"bottom" style=3D"width:141.0pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">10_25_10213_21<o:p></o:p></span></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"163" nowrap=3D"" valign=3D"bottom" style=3D"width:122.0pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"251" nowrap=3D"" valign=3D"bottom" style=3D"width:188.0pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"108" nowrap=3D"" valign=3D"bottom" style=3D"width:80.85pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">7010025<o:p><=
+/o:p></span></p>
+</td>
+<td width=3D"148" nowrap=3D"" valign=3D"bottom" style=3D"width:110.8pt;bord=
+er:none;border-left:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000025845=
+37<o:p></o:p></span></p>
+</td>
+<td width=3D"188" nowrap=3D"" valign=3D"bottom" style=3D"width:141.0pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">10_25_10244_13<o:p></o:p></span></p>
+</td>
+</tr>
+<tr style=3D"height:14.4pt">
+<td width=3D"163" nowrap=3D"" valign=3D"bottom" style=3D"width:122.0pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:solid windowte=
+xt 1.0pt;border-right:none;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"251" nowrap=3D"" valign=3D"bottom" style=3D"width:188.0pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:solid windowte=
+xt 1.0pt;border-right:none;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">GENOVA<o:p></o:p></span></p>
+</td>
+<td width=3D"108" nowrap=3D"" valign=3D"bottom" style=3D"width:80.85pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:solid windowte=
+xt 1.0pt;border-right:none;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">7010025<o:p><=
+/o:p></span></p>
+</td>
+<td width=3D"148" nowrap=3D"" valign=3D"bottom" style=3D"width:110.8pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:solid windowte=
+xt 1.0pt;border-right:none;padding:0cm 3.5pt 0cm 3.5pt;height:14.4pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000025965=
+07<o:p></o:p></span></p>
+</td>
+<td width=3D"188" nowrap=3D"" valign=3D"bottom" style=3D"width:141.0pt;bord=
+er:solid windowtext 1.0pt;border-top:none;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:14.4pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">10_25_10349_17<o:p></o:p></span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b>Campi da anonimizzare</b>:
+<span style=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">CODI=
+CE_EGON_CIVICO</span><o:p></o:p></li><li class=3D"MsoListParagraph" style=
+=3D"margin-left:0cm;mso-list:l0 level2 lfo1"><b>Fonte: Fibercop<o:p></o:p><=
+/b></li><li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0=
+ level2 lfo1"><b>Frequenza: sporadica<o:p></o:p></b></li></ul>
+</ul>
+<p class=3D"MsoNormal"><b><span lang=3D"EN-US"><o:p>&nbsp;</o:p></span></b>=
+</p>
+<ol style=3D"margin-top:0cm" start=3D"3" type=3D"1">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l1 level1 =
+lfo2"><b><span lang=3D"EN-US">EGON_OF_EASY_DEL&nbsp; (</span></b><a href=3D=
+"https://telecomitalia.sharepoint.com/:f:/r/sites/DODLP-DataEngineering-ITE=
+nterpriseLake/Shared%20Documents/Parametriche%20-%20smart%20ingestion/EGON_=
+OF_EASY_DEL?csf=3D1&amp;web=3D1&amp;e=3D0JqtKC"><span class=3D"MsoSmartlink=
+"><span lang=3D"EN-US" style=3D"mso-ligatures:none"><img border=3D"0" width=
+=3D"16" height=3D"16" style=3D"width:.1666in;height:.1666in" id=3D"Picture_=
+x0020_3" src=3D"cid:image001.png@01DB2EE2.CFD65B60" alt=3D"&#8203;Folder ic=
+on"></span></span><span class=3D"MsoSmartlink"><span lang=3D"EN-US">
+ EGON_OF_EASY_DEL</span></span></a><span lang=3D"EN-US">)</span><span lang=
+=3D"EN-US" style=3D"mso-ligatures:none;mso-fareast-language:IT"><o:p></o:p>=
+</span></li></ol>
+<p class=3D"MsoListParagraph"><b><span lang=3D"EN-US"><o:p>&nbsp;</o:p></sp=
+an></b></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b>Descrizione: I</b>n questa tabella sono presenti i civici in coper=
+tura OpenFiber caratterizzati da un alto potenziale di installazione fibra,=
+ ossia quei civici con alta possibilit=E0
+ di esito positivo. Aggiornamento a ottobre 24<b><o:p></o:p></b></li><li cl=
+ass=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 lfo1">=
+<b><span lang=3D"EN-US">Tracciato:
+</span></b><span lang=3D"EN-US">cod_scala (string), <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cod_building_om (s=
+tring), <o:p></o:p></span></li></ul>
+</ul>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cod_building =
+(string),
+<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cod_egon_civico (nu=
+mber),
+<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cod_egon_strada (nu=
+mber),<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;cod_istat_regione (numbe=
+r),<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;cod_istat_provincia (num=
+ber),<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;</span>cod_istat_comune =
+(number),
+<o:p></o:p></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;des_frazione_comune (string),
+<o:p></o:p></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;des_particella_toponomastica (string),
+<o:p></o:p></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;des_indirizzo (string),<o:p></o:p></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;=
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; des_num_civico (number),
+<o:p></o:p></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;des_scala_palazzina (string),
+<o:p></o:p></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt">&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span lang=3D"EN-US">cod_via (number),
+<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;des_coordinate_buil=
+ding (string),<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;cod_pop (string),
+<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;qta_ui (number),
+<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cod_stato_building =
+(number),<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph" style=3D"margin-left:70.8pt"><span lang=3D"EN=
+-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs=
+p;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; cod_stato_palazzina (num=
+ber),
+<o:p></o:p></span></p>
+<p class=3D"MsoNormal" style=3D"margin-left:105.6pt"><span lang=3D"EN-US">&=
+nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dtt_snapshot (date)<o:p></o:p></sp=
+an></p>
+<table class=3D"MsoNormalTable" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" width=3D"2111" style=3D"width:1583.05pt;margin-left:-.05pt;border-co=
+llapse:collapse">
+<tbody>
+<tr style=3D"height:12.9pt">
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.7pt;bord=
+er:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_scala<o:p></o:p></span></b></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_building_om<o:p></o:p></span></b></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_building<o:p></o:p></span></b></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.8pt;border=
+:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;height=
+:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_egon_civico<o:p></o:p></span></b></p>
+</td>
+<td width=3D"91" nowrap=3D"" valign=3D"bottom" style=3D"width:68.3pt;border=
+:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;height=
+:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_egon_strada<o:p></o:p></span></b></p>
+</td>
+<td width=3D"95" nowrap=3D"" valign=3D"bottom" style=3D"width:71.0pt;border=
+:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;height=
+:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_istat_regione<o:p></o:p></span></b></p>
+</td>
+<td width=3D"103" nowrap=3D"" valign=3D"bottom" style=3D"width:76.9pt;borde=
+r:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_istat_provincia<o:p></o:p></span></b></p>
+</td>
+<td width=3D"97" nowrap=3D"" valign=3D"bottom" style=3D"width:72.6pt;border=
+:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;height=
+:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_istat_comune<o:p></o:p></span></b></p>
+</td>
+<td width=3D"114" nowrap=3D"" valign=3D"bottom" style=3D"width:85.45pt;bord=
+er:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">des_frazione_comune<o:p></o:p></span></b></p>
+</td>
+<td width=3D"153" nowrap=3D"" valign=3D"bottom" style=3D"width:114.55pt;bor=
+der:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">des_particella_toponomastica<o:p></o:p></span></b></p=
+>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.75pt;borde=
+r:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">des_indirizzo<o:p></o:p></span></b></p>
+</td>
+<td width=3D"85" nowrap=3D"" valign=3D"bottom" style=3D"width:64.0pt;border=
+:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;height=
+:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">des_num_civico<o:p></o:p></span></b></p>
+</td>
+<td width=3D"104" nowrap=3D"" valign=3D"bottom" style=3D"width:78.35pt;bord=
+er:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">des_scala_palazzina<o:p></o:p></span></b></p>
+</td>
+<td width=3D"67" nowrap=3D"" valign=3D"bottom" style=3D"width:50.2pt;border=
+:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;height=
+:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_via<o:p></o:p></span></b></p>
+</td>
+<td width=3D"127" nowrap=3D"" valign=3D"bottom" style=3D"width:95.15pt;bord=
+er:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">des_coordinate_building<o:p></o:p></span></b></p>
+</td>
+<td width=3D"50" nowrap=3D"" valign=3D"bottom" style=3D"width:37.8pt;border=
+:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;height=
+:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_pop<o:p></o:p></span></b></p>
+</td>
+<td width=3D"40" nowrap=3D"" valign=3D"bottom" style=3D"width:29.75pt;borde=
+r:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">qta_ui<o:p></o:p></span></b></p>
+</td>
+<td width=3D"100" nowrap=3D"" valign=3D"bottom" style=3D"width:75.2pt;borde=
+r:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_stato_building<o:p></o:p></span></b></p>
+</td>
+<td width=3D"106" nowrap=3D"" valign=3D"bottom" style=3D"width:79.4pt;borde=
+r:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">cod_stato_palazzina<o:p></o:p></span></b></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.65pt;borde=
+r:solid windowtext 1.0pt;border-left:none;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><b><span style=3D"color:black;mso-ligatures:none;mso=
+-fareast-language:IT">dtt_snapshot<o:p></o:p></span></b></p>
+</td>
+</tr>
+<tr style=3D"height:12.9pt">
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.7pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">13_066_066060_8000635530_26<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">13_066_066060_8000635530_26<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">13_066_066060_8000635530_26<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.8pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000894232=
+75<o:p></o:p></span></p>
+</td>
+<td width=3D"91" nowrap=3D"" valign=3D"bottom" style=3D"width:68.3pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">38000635530<o=
+:p></o:p></span></p>
+</td>
+<td width=3D"95" nowrap=3D"" valign=3D"bottom" style=3D"width:71.0pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">13<o:p></o:p>=
+</span></p>
+</td>
+<td width=3D"103" nowrap=3D"" valign=3D"bottom" style=3D"width:76.9pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">66<o:p></o:p>=
+</span></p>
+</td>
+<td width=3D"97" nowrap=3D"" valign=3D"bottom" style=3D"width:72.6pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">66060<o:p></o=
+:p></span></p>
+</td>
+<td width=3D"114" nowrap=3D"" valign=3D"bottom" style=3D"width:85.45pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">NULL<o:p></o:p></span></p>
+</td>
+<td width=3D"153" nowrap=3D"" valign=3D"bottom" style=3D"width:114.55pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">VIA<o:p></o:p></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">ROMA<o:p></o:p></span></p>
+</td>
+<td width=3D"85" nowrap=3D"" valign=3D"bottom" style=3D"width:64.0pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">26<o:p></o:p>=
+</span></p>
+</td>
+<td width=3D"104" nowrap=3D"" valign=3D"bottom" style=3D"width:78.35pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">NULL<o:p></o:p></span></p>
+</td>
+<td width=3D"67" nowrap=3D"" valign=3D"bottom" style=3D"width:50.2pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">8000635530<o:=
+p></o:p></span></p>
+</td>
+<td width=3D"127" nowrap=3D"" valign=3D"bottom" style=3D"width:95.15pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">N42.327464_E13.757592<o:p></o:p></span></p>
+</td>
+<td width=3D"50" nowrap=3D"" valign=3D"bottom" style=3D"width:37.8pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">AQBVA<o:p></o:p></span></p>
+</td>
+<td width=3D"40" nowrap=3D"" valign=3D"bottom" style=3D"width:29.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">2<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"100" nowrap=3D"" valign=3D"bottom" style=3D"width:75.2pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"106" nowrap=3D"" valign=3D"bottom" style=3D"width:79.4pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.65pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">28/06/2024<o:=
+p></o:p></span></p>
+</td>
+</tr>
+<tr style=3D"height:12.9pt">
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.7pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">03_018_018023_8000104792_8<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">03_018_018023_8000104792_8<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">03_018_018023_8000104792_8<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.8pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000151435=
+57<o:p></o:p></span></p>
+</td>
+<td width=3D"91" nowrap=3D"" valign=3D"bottom" style=3D"width:68.3pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">38000104792<o=
+:p></o:p></span></p>
+</td>
+<td width=3D"95" nowrap=3D"" valign=3D"bottom" style=3D"width:71.0pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"103" nowrap=3D"" valign=3D"bottom" style=3D"width:76.9pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">18<o:p></o:p>=
+</span></p>
+</td>
+<td width=3D"97" nowrap=3D"" valign=3D"bottom" style=3D"width:72.6pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">18023<o:p></o=
+:p></span></p>
+</td>
+<td width=3D"114" nowrap=3D"" valign=3D"bottom" style=3D"width:85.45pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">BOTTARONE<o:p></o:p></span></p>
+</td>
+<td width=3D"153" nowrap=3D"" valign=3D"bottom" style=3D"width:114.55pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">VIA<o:p></o:p></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">DON GIOVANNI MINZONI<o:p></o:p></span></p>
+</td>
+<td width=3D"85" nowrap=3D"" valign=3D"bottom" style=3D"width:64.0pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">8<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"104" nowrap=3D"" valign=3D"bottom" style=3D"width:78.35pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">NULL<o:p></o:p></span></p>
+</td>
+<td width=3D"67" nowrap=3D"" valign=3D"bottom" style=3D"width:50.2pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">8000104792<o:=
+p></o:p></span></p>
+</td>
+<td width=3D"127" nowrap=3D"" valign=3D"bottom" style=3D"width:95.15pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">N45.086378_E9.112190<o:p></o:p></span></p>
+</td>
+<td width=3D"50" nowrap=3D"" valign=3D"bottom" style=3D"width:37.8pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">PVBFA<o:p></o:p></span></p>
+</td>
+<td width=3D"40" nowrap=3D"" valign=3D"bottom" style=3D"width:29.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">2<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"100" nowrap=3D"" valign=3D"bottom" style=3D"width:75.2pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"106" nowrap=3D"" valign=3D"bottom" style=3D"width:79.4pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.65pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">31/05/2024<o:=
+p></o:p></span></p>
+</td>
+</tr>
+<tr style=3D"height:12.9pt">
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.7pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">11_109_109017_8000687655_5<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">11_109_109017_8000687655_5<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">11_109_109017_8000687655_5<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.8pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801001002915=
+19<o:p></o:p></span></p>
+</td>
+<td width=3D"91" nowrap=3D"" valign=3D"bottom" style=3D"width:68.3pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">38000687655<o=
+:p></o:p></span></p>
+</td>
+<td width=3D"95" nowrap=3D"" valign=3D"bottom" style=3D"width:71.0pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">11<o:p></o:p>=
+</span></p>
+</td>
+<td width=3D"103" nowrap=3D"" valign=3D"bottom" style=3D"width:76.9pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">109<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"97" nowrap=3D"" valign=3D"bottom" style=3D"width:72.6pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">109017<o:p></=
+o:p></span></p>
+</td>
+<td width=3D"114" nowrap=3D"" valign=3D"bottom" style=3D"width:85.45pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">NULL<o:p></o:p></span></p>
+</td>
+<td width=3D"153" nowrap=3D"" valign=3D"bottom" style=3D"width:114.55pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">VIA<o:p></o:p></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">SOLFERINO<o:p></o:p></span></p>
+</td>
+<td width=3D"85" nowrap=3D"" valign=3D"bottom" style=3D"width:64.0pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">5<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"104" nowrap=3D"" valign=3D"bottom" style=3D"width:78.35pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">NULL<o:p></o:p></span></p>
+</td>
+<td width=3D"67" nowrap=3D"" valign=3D"bottom" style=3D"width:50.2pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">8000687655<o:=
+p></o:p></span></p>
+</td>
+<td width=3D"127" nowrap=3D"" valign=3D"bottom" style=3D"width:95.15pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">N43.131426_E13.534550<o:p></o:p></span></p>
+</td>
+<td width=3D"50" nowrap=3D"" valign=3D"bottom" style=3D"width:37.8pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">FMBNA<o:p></o:p></span></p>
+</td>
+<td width=3D"40" nowrap=3D"" valign=3D"bottom" style=3D"width:29.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">1<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"100" nowrap=3D"" valign=3D"bottom" style=3D"width:75.2pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"106" nowrap=3D"" valign=3D"bottom" style=3D"width:79.4pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.65pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">18/01/2024<o:=
+p></o:p></span></p>
+</td>
+</tr>
+<tr style=3D"height:12.9pt">
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.7pt;bord=
+er-top:none;border-left:solid windowtext 1.0pt;border-bottom:none;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">01_096_096033_8000391360_22<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">01_096_096033_8000391360_22<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">01_096_096033_8000391360_22<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.8pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801000547639=
+99<o:p></o:p></span></p>
+</td>
+<td width=3D"91" nowrap=3D"" valign=3D"bottom" style=3D"width:68.3pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">38000391360<o=
+:p></o:p></span></p>
+</td>
+<td width=3D"95" nowrap=3D"" valign=3D"bottom" style=3D"width:71.0pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">1<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"103" nowrap=3D"" valign=3D"bottom" style=3D"width:76.9pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">96<o:p></o:p>=
+</span></p>
+</td>
+<td width=3D"97" nowrap=3D"" valign=3D"bottom" style=3D"width:72.6pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">96033<o:p></o=
+:p></span></p>
+</td>
+<td width=3D"114" nowrap=3D"" valign=3D"bottom" style=3D"width:85.45pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">NULL<o:p></o:p></span></p>
+</td>
+<td width=3D"153" nowrap=3D"" valign=3D"bottom" style=3D"width:114.55pt;bor=
+der:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;he=
+ight:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">VIA<o:p></o:p></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">MONDALFORNO SUPERIORE<o:p></o:p></span></p>
+</td>
+<td width=3D"85" nowrap=3D"" valign=3D"bottom" style=3D"width:64.0pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">22<o:p></o:p>=
+</span></p>
+</td>
+<td width=3D"104" nowrap=3D"" valign=3D"bottom" style=3D"width:78.35pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">NULL<o:p></o:p></span></p>
+</td>
+<td width=3D"67" nowrap=3D"" valign=3D"bottom" style=3D"width:50.2pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">8000391360<o:=
+p></o:p></span></p>
+</td>
+<td width=3D"127" nowrap=3D"" valign=3D"bottom" style=3D"width:95.15pt;bord=
+er:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;hei=
+ght:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">N45.624495_E8.180035<o:p></o:p></span></p>
+</td>
+<td width=3D"50" nowrap=3D"" valign=3D"bottom" style=3D"width:37.8pt;border=
+:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">BIAYA<o:p></o:p></span></p>
+</td>
+<td width=3D"40" nowrap=3D"" valign=3D"bottom" style=3D"width:29.75pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">1<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"100" nowrap=3D"" valign=3D"bottom" style=3D"width:75.2pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"106" nowrap=3D"" valign=3D"bottom" style=3D"width:79.4pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.65pt;borde=
+r:none;border-right:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;heig=
+ht:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">31/05/2024<o:=
+p></o:p></span></p>
+</td>
+</tr>
+<tr style=3D"height:12.9pt">
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.7pt;bord=
+er:solid windowtext 1.0pt;border-top:none;padding:0cm 3.5pt 0cm 3.5pt;heigh=
+t:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">09_051_051007_8001299943_146<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-r=
+ight:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">09_051_051007_8001299943_146<o:p></o:p></span></p>
+</td>
+<td width=3D"170" nowrap=3D"" valign=3D"bottom" style=3D"width:127.75pt;bor=
+der-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-r=
+ight:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">09_051_051007_8001299943_146<o:p></o:p></span></p>
+</td>
+<td width=3D"96" nowrap=3D"" valign=3D"bottom" style=3D"width:71.8pt;border=
+-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-righ=
+t:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">3801001911985=
+90<o:p></o:p></span></p>
+</td>
+<td width=3D"91" nowrap=3D"" valign=3D"bottom" style=3D"width:68.3pt;border=
+-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-righ=
+t:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">38001299943<o=
+:p></o:p></span></p>
+</td>
+<td width=3D"95" nowrap=3D"" valign=3D"bottom" style=3D"width:71.0pt;border=
+-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-righ=
+t:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">9<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"103" nowrap=3D"" valign=3D"bottom" style=3D"width:76.9pt;borde=
+r-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">51<o:p></o:p>=
+</span></p>
+</td>
+<td width=3D"97" nowrap=3D"" valign=3D"bottom" style=3D"width:72.6pt;border=
+-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-righ=
+t:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">51007<o:p></o=
+:p></span></p>
+</td>
+<td width=3D"114" nowrap=3D"" valign=3D"bottom" style=3D"width:85.45pt;bord=
+er-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">NULL<o:p></o:p></span></p>
+</td>
+<td width=3D"153" nowrap=3D"" valign=3D"bottom" style=3D"width:114.55pt;bor=
+der-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-r=
+ight:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">VIA<o:p></o:p></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.75pt;borde=
+r-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">CASATO<o:p></o:p></span></p>
+</td>
+<td width=3D"85" nowrap=3D"" valign=3D"bottom" style=3D"width:64.0pt;border=
+-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-righ=
+t:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">146<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"104" nowrap=3D"" valign=3D"bottom" style=3D"width:78.35pt;bord=
+er-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">NULL<o:p></o:p></span></p>
+</td>
+<td width=3D"67" nowrap=3D"" valign=3D"bottom" style=3D"width:50.2pt;border=
+-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-righ=
+t:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">8001299943<o:=
+p></o:p></span></p>
+</td>
+<td width=3D"127" nowrap=3D"" valign=3D"bottom" style=3D"width:95.15pt;bord=
+er-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-ri=
+ght:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">N43.617005_E12.002341<o:p></o:p></span></p>
+</td>
+<td width=3D"50" nowrap=3D"" valign=3D"bottom" style=3D"width:37.8pt;border=
+-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-righ=
+t:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal"><span style=3D"color:black;mso-ligatures:none;mso-fa=
+reast-language:IT">ARALA<o:p></o:p></span></p>
+</td>
+<td width=3D"40" nowrap=3D"" valign=3D"bottom" style=3D"width:29.75pt;borde=
+r-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">1<o:p></o:p><=
+/span></p>
+</td>
+<td width=3D"100" nowrap=3D"" valign=3D"bottom" style=3D"width:75.2pt;borde=
+r-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"106" nowrap=3D"" valign=3D"bottom" style=3D"width:79.4pt;borde=
+r-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">102<o:p></o:p=
+></span></p>
+</td>
+<td width=3D"86" nowrap=3D"" valign=3D"bottom" style=3D"width:64.65pt;borde=
+r-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-rig=
+ht:solid windowtext 1.0pt;padding:0cm 3.5pt 0cm 3.5pt;height:12.9pt">
+<p class=3D"MsoNormal" align=3D"right" style=3D"text-align:right"><span sty=
+le=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">18/01/2024<o:=
+p></o:p></span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p class=3D"MsoListParagraph" style=3D"margin-left:72.0pt"><o:p>&nbsp;</o:p=
+></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b>Campi da anonimizzare</b>:
+<span style=3D"color:black;mso-ligatures:none;mso-fareast-language:IT">cod_=
+egon_civico</span> ,<span style=3D"color:black;mso-ligatures:none;mso-farea=
+st-language:IT"> cod_egon_strada, des_particella_toponomastica, des_indiriz=
+zo, des_num_civico, des_coordinate_building</span><o:p></o:p></li><li class=
+=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 lfo1"><b>=
+Fonte: OpenFiber<o:p></o:p></b></li><li class=3D"MsoListParagraph" style=3D=
+"margin-left:0cm;mso-list:l0 level2 lfo1"><b>Frequenza: sporadica</b><span =
+style=3D"mso-ligatures:none;mso-fareast-language:IT"><o:p></o:p></span></li=
+></ul>
+</ul>
+<p class=3D"MsoNormal"><span lang=3D"EN-US" style=3D"mso-ligatures:none;mso=
+-fareast-language:IT"><o:p>&nbsp;</o:p></span></p>
+<ol style=3D"margin-top:0cm" start=3D"4" type=3D"1">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l1 level1 =
+lfo2"><b><span lang=3D"EN-US" style=3D"mso-ligatures:none;mso-fareast-langu=
+age:IT">speech_recording_parameter
+</span></b><a href=3D"https://telecomitalia.sharepoint.com/:f:/r/sites/DODL=
+P-DataEngineering-ITEnterpriseLake/Shared%20Documents/Parametriche%20-%20sm=
+art%20ingestion/speech_recording_parameter?csf=3D1&amp;web=3D1&amp;e=3DQFlO=
+cU"><span class=3D"MsoSmartlink">&nbsp;</span><span class=3D"MsoSmartlink">=
+<span lang=3D"EN-US" style=3D"mso-ligatures:none"><img border=3D"0" width=
+=3D"16" height=3D"16" style=3D"width:.1666in;height:.1666in" id=3D"Picture_=
+x0020_4" src=3D"cid:image001.png@01DB2EE2.CFD65B60" alt=3D"&#8203;Folder ic=
+on"></span></span><span class=3D"MsoSmartlink"><span lang=3D"EN-US">&nbsp;s=
+peech_recording_parameter</span></span></a><span lang=3D"EN-US" style=3D"ms=
+o-ligatures:none;mso-fareast-language:IT"><o:p></o:p></span></li></ol>
+<p class=3D"MsoListParagraph"><b><span lang=3D"EN-US" style=3D"mso-ligature=
+s:none;mso-fareast-language:IT"><o:p>&nbsp;</o:p></span></b></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">Descriz=
+ione</span></b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">:=
+ In questa tabella sono presenti i parametri
+ che serviranno ai modelli di generative AI per il progetto di speech recor=
+ding<o:p></o:p></span></li><li class=3D"MsoListParagraph" style=3D"margin-l=
+eft:0cm;mso-list:l0 level2 lfo1"><b><span style=3D"mso-ligatures:none;mso-f=
+areast-language:IT">Tracciato</span></b><span style=3D"mso-ligatures:none;m=
+so-fareast-language:IT">:
+<o:p></o:p></span></li></ul>
+</ul>
+<p class=3D"MsoListParagraph" style=3D"margin-left:106.2pt"><span style=3D"=
+mso-ligatures:none;mso-fareast-language:IT">Sentiment (string): dizionario =
+con riferimento ai parametri del modello di sentiment<o:p></o:p></span></p>
+<p class=3D"MsoNormal" style=3D"margin-left:105.0pt"><span style=3D"mso-lig=
+atures:none;mso-fareast-language:IT">Summarization (string): dizionario con=
+ riferimento ai parametri del modello di summarization<o:p></o:p></span></p=
+>
+<p class=3D"MsoNormal" style=3D"margin-left:105.0pt"><span style=3D"mso-lig=
+atures:none;mso-fareast-language:IT">Inference (string): dizionario con rif=
+erimento ai parametri del modello di inferenza<o:p></o:p></span></p>
+<p class=3D"MsoNormal" style=3D"margin-left:105.0pt"><span style=3D"mso-lig=
+atures:none;mso-fareast-language:IT">fine_tuning_parameters(string): dizion=
+ario con riferimento ai parametri del modello fine tunato<o:p></o:p></span>=
+</p>
+<p class=3D"MsoNormal" style=3D"margin-left:105.0pt"><span style=3D"mso-lig=
+atures:none;mso-fareast-language:IT">Ambito(string): ambito di riferimento =
+(co_fix, co_mob, etc..)<o:p></o:p></span></p>
+<p class=3D"MsoNormal" style=3D"margin-left:105.0pt"><span style=3D"mso-lig=
+atures:none;mso-fareast-language:IT">flg_ambito(integer): flag dicotomico p=
+er indicare se l'ambito =E8 da utilizzare o tenere silente<o:p></o:p></span=
+></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">Frequen=
+za</span></b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">: s=
+poradica<o:p></o:p></span></li></ul>
+</ul>
+<p class=3D"MsoNormal"><span style=3D"mso-ligatures:none;mso-fareast-langua=
+ge:IT"><o:p>&nbsp;</o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-ligatures:none;mso-fareast-langua=
+ge:IT"><o:p>&nbsp;</o:p></span></p>
+<ol style=3D"margin-top:0cm" start=3D"5" type=3D"1">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l1 level1 =
+lfo2"><b><span lang=3D"EN-US" style=3D"mso-ligatures:none;mso-fareast-langu=
+age:IT">co_fix_speech_training_set
+</span></b><a href=3D"https://telecomitalia.sharepoint.com/:f:/r/sites/DODL=
+P-DataEngineering-ITEnterpriseLake/Shared%20Documents/Parametriche%20-%20sm=
+art%20ingestion/co_fix_speech_training_set?csf=3D1&amp;web=3D1&amp;e=3DZ717=
+Tv"><span class=3D"MsoSmartlink"><span lang=3D"EN-US" style=3D"mso-ligature=
+s:none"><img border=3D"0" width=3D"16" height=3D"16" style=3D"width:.1666in=
+;height:.1666in" id=3D"Picture_x0020_5" src=3D"cid:image001.png@01DB2EE2.CF=
+D65B60" alt=3D"&#8203;Folder icon"></span></span><span class=3D"MsoSmartlin=
+k"><span lang=3D"EN-US">&nbsp;co_fix_speech_training_set</span></span></a><=
+span lang=3D"EN-US" style=3D"mso-ligatures:none;mso-fareast-language:IT"><o=
+:p></o:p></span></li></ol>
+<p class=3D"MsoListParagraph"><b><span lang=3D"EN-US" style=3D"mso-ligature=
+s:none;mso-fareast-language:IT"><o:p>&nbsp;</o:p></span></b></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">Descriz=
+ione</span></b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">:=
+ In questa tabella sono presenti le conversazioni
+ con i relativi topic associati, che serviranno ai modelli di generative AI=
+ per l'addestramento<o:p></o:p></span></li></ul>
+</ul>
+<p class=3D"MsoNormal" style=3D"margin-left:18.0pt"><span style=3D"mso-liga=
+tures:none;mso-fareast-language:IT"><o:p>&nbsp;</o:p></span></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">Traccia=
+to</span></b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">:
+<o:p></o:p></span></li></ul>
+</ul>
+<p class=3D"MsoListParagraph" style=3D"margin-left:72.0pt"><span style=3D"m=
+so-ligatures:none;mso-fareast-language:IT">Summarization (string): rielabor=
+azione sintetizzata e summarizzata della conversazione<o:p></o:p></span></p=
+>
+<p class=3D"MsoListParagraph" style=3D"margin-left:72.0pt"><span style=3D"m=
+so-ligatures:none;mso-fareast-language:IT">Topic (string): topic associato =
+alla conversazione<o:p></o:p></span></p>
+<p class=3D"MsoListParagraph"><span style=3D"mso-ligatures:none;mso-fareast=
+-language:IT"><o:p>&nbsp;</o:p></span></p>
+<ul style=3D"margin-top:0cm" type=3D"disc">
+<ul style=3D"margin-top:0cm" type=3D"circle">
+<li class=3D"MsoListParagraph" style=3D"margin-left:0cm;mso-list:l0 level2 =
+lfo1"><b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">Frequen=
+za</span></b><span style=3D"mso-ligatures:none;mso-fareast-language:IT">: s=
+poradica<o:p></o:p></span></li></ul>
+</ul>
+<p class=3D"MsoNormal"><span style=3D"mso-ligatures:none;mso-fareast-langua=
+ge:IT"><o:p>&nbsp;</o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-ligatures:none;mso-fareast-langua=
+ge:IT"><o:p>&nbsp;</o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-ligatures:none;mso-fareast-langua=
+ge:IT">Sentiamoci per qualsiasi cosa<o:p></o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-ligatures:none;mso-fareast-langua=
+ge:IT"><o:p>&nbsp;</o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-ligatures:none;mso-fareast-langua=
+ge:IT">Daniele e Stefania<o:p></o:p></span></p>
+<p align=3D"center" style=3D"margin:5.0pt;text-align:center"><span style=3D=
+"font-size:8.0pt;font-family:&quot;TIM Sans&quot;,serif;color:#4472C4">Grup=
+po TIM - Uso Interno - Tutti i diritti riservati.<o:p></o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-ligatures:none;mso-fareast-langua=
+ge:IT"><o:p>&nbsp;</o:p></span></p>
+<p align=3D"center" style=3D"margin:5.0pt;text-align:center"><span style=3D=
+"font-size:8.0pt;font-family:&quot;TIM Sans&quot;,serif;color:#4472C4">Grup=
+po TIM - Uso Interno - Tutti i diritti riservati.<o:p></o:p></span></p>
+</div>
+<br>
+<p style=3D"font-family:TIM Sans;font-size:8pt;color:#4472C4;margin:5pt;fon=
+t-style:normal;font-weight:normal;text-decoration:none;" align=3D"Center">
+Gruppo TIM - Uso Interno - Tutti i diritti riservati.<br>
+</p>
+</body>
+</html>
+
+--_000_PAWPR07MB929984775A6526669DFC42D9E0512PAWPR07MB9299eurp_--
+
+--_004_PAWPR07MB929984775A6526669DFC42D9E0512PAWPR07MB9299eurp_
+Content-Type: image/png; name="image001.png"
+Content-Description: image001.png
+Content-Disposition: inline; filename="image001.png"; size=488;
+	creation-date="Mon, 04 Nov 2024 16:56:03 GMT";
+	modification-date="Tue, 18 Mar 2025 14:18:00 GMT"
+Content-ID: <image001.png@01DB2EE2.CFD65B60>
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACx
+jwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAABnSURBVFhH7dFBCsAgDETRHEs9UD1lVr1VNpVC
+s6qLMAoKTuBvxwcKr5T0IOWc7m9i7Hrj0aYgfMzMwqnqD4O2DwCp1qsLjOQbMGDk8Tffgb5gRgQQ
+QAABBBBAAAEE7AdY1XrA4SfSAB0mB0vVCTxWAAAAAElFTkSuQmCC
+
+--_004_PAWPR07MB929984775A6526669DFC42D9E0512PAWPR07MB9299eurp_--

@@ -1,0 +1,16 @@
+{
+    "models": {
+        "gemini-1.5-flash": {
+            "max_tokens": 8192,
+            "description": "Modello avanzato e veloce, ideale per analisi di documenti complessi."
+        },
+        "gemini-1.5-flash-latest": {
+            "max_tokens": 8192,
+            "description": "L'ultima versione del modello flash, veloce e potente."
+        },
+        "gemini-1.5-pro-latest": {
+            "max_tokens": 8192,
+            "description": "Il modello multimodale più avanzato, capace di analizzare testo e immagini."
+        }
+    }
+}

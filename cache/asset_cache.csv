@@ -1,0 +1,66 @@
+asset_type,location,path,size_bytes,last_modified
+data,local,files_data/opera_tt_out_sla_up_20250630.csv.incomplete_backup,56802019,2025-07-24T10:04:27.586339
+data,local,files_data/survey_usage_up_20250729.csv.backup,12848080,2025-07-29T21:44:04.936202
+data,local,files_data/2S2024_FTTH.zip,33817399,2025-07-19T00:04:10.856265
+data,local,files_data/opera_tt_out_sla_up_20241231.csv.backup,135597708,2025-07-19T01:02:58.600628
+data,local,files_data/1S2025_FTTH.zip,31718939,2025-07-19T00:04:03.844763
+data,local,files_data/ptf_ent_ricavi_afc_20241231_v1.csv,21988967,2025-07-18T07:49:11.044322
+data,local,files_data/ent_mkt_vista_strategy_dei_ricavi_con_ptf_20241231.csv,22777661,2025-07-29T20:57:32.692734
+data,local,files_data/opera_tt_out_sla_up_20250630.csv,128196582,2025-07-24T11:32:24.975927
+data,local,files_data/Survey_Usage_up_v1.csv,13272800,2025-07-30T13:58:47.085900
+data,local,files_data/survey_usage_up_20250729_old.csv,13063590,2025-07-30T12:22:23.370922
+data,local,files_data/opera_tt_out_sla_up_20250630.csv.partial_backup,91536434,2025-07-24T10:11:25.136318
+data,local,files_data/Survey_Usage copia.csv,12777398,2025-07-30T13:35:18.937410
+data,local,files_data/~$Survey_Usage.xlsx,165,2025-07-30T16:15:38.784581
+data,local,files_data/Survey_Usage copia.xlsx,6777075,2025-07-29T19:49:01.845867
+data,local,files_data/asset_census_report.csv,6057,2025-07-31T06:55:22.447079
+data,local,files_data/opera_tt_out_sla_up_20250630.csv.backup,137190415,2025-07-24T10:11:59.237747
+data,local,files_data/Survey_Usage_up_20250729.csv,16363072,2025-07-30T14:23:40.009512
+data,local,files_data/ENT_MKT_VISTA_STRATEGY_DEI_RICAVI copia.csv,22777661,2025-07-29T20:57:32.692734
+data,local,files_data/ptf_ent_ricavi_afc_20241231.csv,22777661,2025-07-29T11:50:29.401412
+data,local,files_data/survey_usage_up_20250729 copia.csv,12848080,2025-07-29T21:44:04.936202
+data,local,files_data/opera_tt_out_sla_up_20241231.csv.incorrect_backup,137190411,2025-07-24T11:21:21.699453
+data,local,files_data/opera_tt_out_sla_up_20250630.csv.temp,104570802,2025-07-24T10:12:57.020782
+data,local,files_data/Survey_Usage.xlsx,6777075,2025-07-29T19:49:01.845867
+data,local,files_data/opera_tt_out_sla_up_20241231.csv,137190411,2025-07-24T10:19:46.001089
+data,local,files_data/openstream_standard_20250710.csv,730061873,2025-07-11T06:52:38.872383
+data,local,files_data/2S2024_FTTH/2S2024_ADSL.csv,22848322,2025-07-17T10:55:56
+data,local,files_data/2S2024_FTTH/2S2024_FTTH.csv,30100995,2025-07-17T10:56:40
+data,local,files_data/2S2024_FTTH/2S2024_FTTC.csv,84241362,2025-07-17T10:56:22
+data,local,files_data/1S2025_FTTH/1S2025_FTTH.csv,34651200,2025-07-17T10:54:50
+data,local,files_data/1S2025_FTTH/1S2025_ADSL.csv,19499061,2025-07-16T18:32:28
+data,local,files_data/1S2025_FTTH/1S2025_FTTC.csv,74046587,2025-07-17T10:54:06
+metadata,local,metadata/opera_tt_out_sla_up.metadata.accepted.json,10224,2025-07-23T19:21:01.695310
+metadata,local,metadata/ent_mkt_vista_strategy_dei_ricavi_con_ptf.metadata.json,67654,2025-07-30T17:12:39.350821
+metadata,local,metadata/openstream_standard.metadata.json,27570,2025-07-14T20:35:44.023579
+metadata,local,metadata/NOME_CORRETTO_MANUALE.metadata.json,58624,2025-07-17T15:39:10.119872
+metadata,local,metadata/ptf_ent_ricavi_afc.metadata.accepted.json,57013,2025-07-29T11:55:23.888676
+metadata,local,metadata/ptf_ent_ricavi_afc.metadata.json,57013,2025-07-29T11:55:23.887134
+metadata,local,metadata/ent_mkt_vista_strategy_dei_ricavi_con_ptf.metadata.accepted.json,67654,2025-07-30T17:12:50.461333
+metadata,local,metadata/infratel_map.metadata.json,13309,2025-02-02T09:34:53.892280
+metadata,local,metadata/survey_usage_up.metadata.accepted.json,78157,2025-07-30T11:27:49.599194
+metadata,local,metadata/egon_of_easy_del.metadata.json,15427,2025-03-18T21:49:19.205125
+metadata,local,metadata/survey_usage_up.metadata.json,78196,2025-07-30T13:22:48.097360
+metadata,local,metadata/egon_fc_portale_priv.metadata.json,15851,2025-03-28T21:18:13.484063
+metadata,local,metadata/opera_tt_out_sla_up.metadata.json,10224,2025-07-23T19:21:01.694808
+metadata,local,metadata/timgis_egon_results.metadata.json,5841,2025-02-02T09:05:56.912184
+metadata,local,metadata/NOME_VALIDO_MANUALE.metadata.json,58612,2025-07-17T15:41:36.964305
+metadata,local,metadata/openstream_standard.metadata.accepted.json,30035,2025-07-12T12:39:05.516221
+sif,local,field_specifications/ENT_MKT_VISTA_STRATEGY_DEI_RICAVI_CON_PTF.pdf,98999,2025-07-29T12:12:31.790357
+sif,local,field_specifications/~$rvey_Usage.docx,162,2025-07-29T21:53:23.653538
+sif,local,field_specifications/anagrafica_pdv.pdf,51885,2025-03-27T17:38:00.304220
+sif,local,field_specifications/OF_DB_Copertura_AB v2.4.pdf,412117,2025-07-10T15:19:12.269422
+sif,local,field_specifications/ENT_MKT_VISTA_STRATEGY_DEI_RICAVI_CON_PTF.sif.json,12440,2025-07-29T21:06:17.587365
+sif,local,field_specifications/timgis_egon_results.sif.txt,294,2025-01-30T21:33:49.988117
+sif,local,field_specifications/FUORI SLA_TT.docx,30607,2025-07-19T00:03:03.471061
+sif,local,field_specifications/Survey_Usage.docx,35926,2025-07-29T19:50:22.501928
+sif,local,field_specifications/OF_DB_Copertura_AB v2.4.json,7002,2025-07-10T22:25:15.060291
+sif,local,field_specifications/egon_fc_portale_priv.sif.txt,704,2025-03-28T19:28:38.849840
+sif,local,field_specifications/304821_Industrializzazione Mobyx.docx,92856,2025-07-17T07:28:37.207498
+sif,local,field_specifications/20250324 - Easy Delivery ....integrazione coperture Open Fiber.xlsx,529872,2025-03-28T05:28:22.473435
+sif,local,field_specifications/infratel_map_sample.sif.txt,1527,2025-01-28T12:17:07.613084
+sif,local,field_specifications/1H25_ADSL_estratto.xlsx,12715,2025-07-19T00:01:45.397166
+sif,local,field_specifications/Ingestion file (geo + speech).eml,101400,2025-03-18T15:23:18.078470
+sif,local,field_specifications/SIF_METADATA/Survey_Usage.json,14024,2025-07-29T23:05:51.118377
+sif,local,field_specifications/SIF_METADATA/FUORI SLA_TT.json,1450,2025-07-19T07:21:43.297782
+sif,local,field_specifications/SIF_METADATA/ENT_MKT_VISTA_STRATEGY_DEI_RICAVI_CON_PTF.json,12311,2025-07-29T21:36:20.212567

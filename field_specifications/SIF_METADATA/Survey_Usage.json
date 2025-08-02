@@ -1,0 +1,526 @@
+{
+    "fields": [
+        {
+            "NOME_CAMPO": "id_questionario",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "local_response_date",
+            "TIPO": "TIMESTAMP",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "canale_erogazione_survey",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "data_int",
+            "TIPO": "DATE",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "aol",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "aou",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "nome_lista",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "data_estrazione_lista",
+            "TIPO": "TIMESTAMP",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tipo_sondaggio",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "email",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "codice_fiscale/partita_iva",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "aoa",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "canale_vendita",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "comune",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "derscrizione_lavoro",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "desc_originale_rientro_fonia",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "dettaglio_tipo_lavorazione",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "wi_fi_e_certificato",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "famiglia_servizio",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "fonia_dati",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "id_impianto",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "id_ngom",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "id_ref",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "indirizzo",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "intervento",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "modem_tim",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "num_appuntamenti",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "ol_in_catena",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "provincia",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "rif_cognome",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "rif_nome",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tipo_ambito_fonia",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tipo_fibra",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tipo_lavoro_new",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tipo_servizio",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "offerta_richiesta",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "servizio_richiesto",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "osat10tim",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "uso_connessione",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "velocita_connessione1",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "stabilit\u00e0_connessione",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "soddisfazione__wifi_commento",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "soddisfazione_wifi",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "utilita_app_mytim",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "utilita_app_mytim_commento",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "soddisfazione_navigazione_sicura",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "soddisfazione_navigazione",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "assistenza_immediata",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "garantiti",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "onboarding_delivery_clf_flag",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "onboarding_delivery",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insodd_wifi",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insodd_wifi_garantito",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insodd_navig_sicura",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insodd_assistenza",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "servizio_clienti___altro",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insodd_garantiti",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "soddisfatti_e_garantiti___altro",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tablet",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tablet_commento",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "osat_10_unica_power",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_sodd_power",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tim_unica_power_sodd___altro",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insodd_power",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tim_unica_power_insodd___altro",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "nps_commento",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "nps_fruition",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tv",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tv_commento",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "modem",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "modem_commento",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "navigazione_sicura",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "navigazione_sicura_no_motivi",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "fruition_open_comment",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "osat10_tim_commento",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tim_navigazione_sicura_insodd__",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "assistenza_tecnica",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "assistenza_commerciale",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "offerta_sottoscritta",
+            "TIPO": "INT",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insodd_assistenza_tecnica",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insoddisfatto_assistenza",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insoddisfatto_offerta",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "hai_selezionato_che_non_sei",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "contento_tim_commento",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "tim_unica_conferma",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "motivo_insoddisfazione",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        },
+        {
+            "NOME_CAMPO": "other___text_input",
+            "TIPO": "STRING",
+            "LUNGHEZZA": null,
+            "DESCRIZIONE": null
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+--- Report di Conformità ---
+
+File Dati Analizzato: /Users/lucabiddau/Documents/CODE/SMART_INGESTION_GEMINI/FILES_DATA/openstream_standard_20250710.csv
+Data Analisi: 2025-07-11 07:42:42
+
+--- Riepilogo Conformità Strutturale ---
+- Percentuale di Conformità: 100.00%
+- Campi Corrispondenti: 25 / 25
+- Campi Extra nel File Dati (non in SIF): 0
+- Campi Mancanti nel File Dati (richiesti da SIF): 0
+
+--- Dettagli Campi ---
+
+1. Campi Corrispondenti:
+  - civico
+  - codice_via
+  - comune
+  - coordinate_building
+  - data_rfa_effettiva
+  - data_rfa_indicativa
+  - data_rfc_effettiva
+  - data_rfc_indicativa
+  - data_ultima_modifica_record
+  - data_ultima_variazione_stato_building
+  - data_ultima_variazione_stato_scala_palazzina
+  - frazione
+  - id_building
+  - id_egon_civico
+  - id_egon_strada
+  - id_scala
+  - indirizzo
+  - particella_top
+  - pop
+  - provincia
+  - regione
+  - scala_palazzina
+  - stato_building
+  - stato_scala_palazzina
+  - totale_ui
+
+2. Campi Extra (presenti nei dati ma non nelle specifiche):
+  Nessuno.
+
+3. Campi Mancanti (presenti nelle specifiche ma non nei dati):
+  Nessuno.
+
+
+--- Analisi Qualità Dati (Conteggio Nulli) ---
+
+Totale righe analizzate: 3674945
+
+Campo                                    Valori Nulli    Percentuale
+---------------------------------------- --------------- ----------
+ID_SCALA                                 0               0.00%
+REGIONE                                  0               0.00%
+PROVINCIA                                0               0.00%
+COMUNE                                   0               0.00%
+FRAZIONE                                 2528605         68.81%
+PARTICELLA_TOP                           7343            0.20%
+INDIRIZZO                                0               0.00%
+CIVICO                                   0               0.00%
+SCALA_PALAZZINA                          3504480         95.36%
+CODICE_VIA                               0               0.00%
+ID_BUILDING                              0               0.00%
+COORDINATE_BUILDING                      0               0.00%
+POP                                      0               0.00%
+TOTALE_UI                                0               0.00%
+STATO_BUILDING                           0               0.00%
+STATO_SCALA_PALAZZINA                    0               0.00%
+DATA_RFC_INDICATIVA                      3627116         98.70%
+DATA_RFC_EFFETTIVA                       3665534         99.74%
+DATA_RFA_INDICATIVA                      3674942         100.00%
+DATA_RFA_EFFETTIVA                       3674196         99.98%
+DATA_ULTIMA_MODIFICA_RECORD              1               0.00%
+DATA_ULTIMA_VARIAZIONE_STATO_BUILDING    1608310         43.76%
+DATA_ULTIMA_VARIAZIONE_STATO_SCALA_PALAZZINA 3586511         97.59%
+ID_EGON_CIVICO                           15865           0.43%
+ID_EGON_STRADA                           3272            0.09%
+
+--- Fine Report ---

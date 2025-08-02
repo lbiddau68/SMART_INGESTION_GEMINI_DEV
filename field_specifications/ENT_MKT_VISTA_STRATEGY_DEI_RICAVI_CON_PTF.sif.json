@@ -1,0 +1,460 @@
+{
+  "fields": [
+    {
+      "NOME_CAMPO": "STRUTTURA",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Struttura organizzativa."
+    },
+    {
+      "NOME_CAMPO": "TERR",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Territorio di riferimento."
+    },
+    {
+      "NOME_CAMPO": "SEGMENTO",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Segmento di mercato."
+    },
+    {
+      "NOME_CAMPO": "CF_CAPOGRUPPO",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Codice fiscale del capogruppo."
+    },
+    {
+      "NOME_CAMPO": "DI_CUI_OLIVETTI",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Quota Olivetti."
+    },
+    {
+      "NOME_CAMPO": "1_1_FONIA",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla fonia."
+    },
+    {
+      "NOME_CAMPO": "1_2_TD_TRADIZIONALE",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla tecnologia tradizionale."
+    },
+    {
+      "NOME_CAMPO": "1_3_TD_INNOVATIVA",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla tecnologia innovativa."
+    },
+    {
+      "NOME_CAMPO": "1_4_PRODOTTI_FONIA",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai prodotti di fonia."
+    },
+    {
+      "NOME_CAMPO": "1_5_PRODOTTI_DATI",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai prodotti dati."
+    },
+    {
+      "NOME_CAMPO": "1_7_DEVICE_MANAGEMENT",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla gestione dei dispositivi."
+    },
+    {
+      "NOME_CAMPO": "1_7_INFRASTRUCTURE",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo all'infrastruttura."
+    },
+    {
+      "NOME_CAMPO": "1_7_NETWORK_MANAGEMENT",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla gestione della rete."
+    },
+    {
+      "NOME_CAMPO": "1_8_NETWORK_MANAGEMENT_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla gestione della rete cloud."
+    },
+    {
+      "NOME_CAMPO": "1_8_SECURITY_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla sicurezza cloud."
+    },
+    {
+      "NOME_CAMPO": "1_9_SPD_NON_ATTRIBUITO",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo a spese non attribuite."
+    },
+    {
+      "NOME_CAMPO": "4_AR_FIX",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ad AR FIX."
+    },
+    {
+      "NOME_CAMPO": "4_1_FONIA",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla fonia."
+    },
+    {
+      "NOME_CAMPO": "4_2_TD_TRADIZIONALE",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla tecnologia tradizionale."
+    },
+    {
+      "NOME_CAMPO": "4_3_TD_INNOVATIVA",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla tecnologia innovativa."
+    },
+    {
+      "NOME_CAMPO": "4_4_PRODOTTI_FONIA",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai prodotti di fonia."
+    },
+    {
+      "NOME_CAMPO": "4_5_PRODOTTI_DATI",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai prodotti dati."
+    },
+    {
+      "NOME_CAMPO": "4_6_PRODOTTI_ADSL",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai prodotti ADSL."
+    },
+    {
+      "NOME_CAMPO": "4_7_APPLICATION_AND_PLATFORM_AND_VERTICAL",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ad applicazioni, piattaforme e verticali."
+    },
+    {
+      "NOME_CAMPO": "4_7_DEVICE_MANAGEMENT",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla gestione dei dispositivi."
+    },
+    {
+      "NOME_CAMPO": "4_7_SOLUZIONI_ON_SITE_E_PRODOTTI",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo a soluzioni on-site e prodotti."
+    },
+    {
+      "NOME_CAMPO": "4_7_IOT_1",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo all'IoT."
+    },
+    {
+      "NOME_CAMPO": "4_8_APPLICATION_AND_PLATFORM_AND_VERTICAL_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ad applicazioni, piattaforme e verticali cloud."
+    },
+    {
+      "NOME_CAMPO": "4_8_CLOUD_SOLUTIONS",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo a soluzioni cloud."
+    },
+    {
+      "NOME_CAMPO": "4_8_INFRASTRUCTURE_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo all'infrastruttura cloud."
+    },
+    {
+      "NOME_CAMPO": "4_8_NETWORK_MANAGEMENT_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla gestione della rete cloud."
+    },
+    {
+      "NOME_CAMPO": "4_8_SECURITY_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla sicurezza cloud."
+    },
+    {
+      "NOME_CAMPO": "4_9_SPD_NON_ATTRIBUITO",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo a spese non attribuite."
+    },
+    {
+      "NOME_CAMPO": "6_1_FONIA",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla fonia."
+    },
+    {
+      "NOME_CAMPO": "6_2_TD_TRADIZIONALE",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla tecnologia tradizionale."
+    },
+    {
+      "NOME_CAMPO": "6_3_TD_INNOVATIVA",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla tecnologia innovativa."
+    },
+    {
+      "NOME_CAMPO": "6_4_PRODOTTI_FONIA",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai prodotti di fonia."
+    },
+    {
+      "NOME_CAMPO": "6_5_PRODOTTI_DATI",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai prodotti dati."
+    },
+    {
+      "NOME_CAMPO": "6_6_PRODOTTI_ADSL",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai prodotti ADSL."
+    },
+    {
+      "NOME_CAMPO": "6_7_APPLICATION_AND_PLATFORM_AND_VERTICAL",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ad applicazioni, piattaforme e verticali."
+    },
+    {
+      "NOME_CAMPO": "6_7_DEVICE_MANAGEMENT",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla gestione dei dispositivi."
+    },
+    {
+      "NOME_CAMPO": "6_7_INFRASTRUCTURE",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo all'infrastruttura."
+    },
+    {
+      "NOME_CAMPO": "6_7_NETWORK_MANAGEMENT",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla gestione della rete."
+    },
+    {
+      "NOME_CAMPO": "6_7_SOLUZIONI_ON_SITE_E_PRODOTTI",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo a soluzioni on-site e prodotti."
+    },
+    {
+      "NOME_CAMPO": "6_8_APPLICATION_AND_PLATFORM_AND_VERTICAL_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ad applicazioni, piattaforme e verticali cloud."
+    },
+    {
+      "NOME_CAMPO": "6_8_INFRASTRUCTURE_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo all'infrastruttura cloud."
+    },
+    {
+      "NOME_CAMPO": "6_8_NETWORK_MANAGEMENT_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla gestione della rete cloud."
+    },
+    {
+      "NOME_CAMPO": "6_8_SECURITY_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla sicurezza cloud."
+    },
+    {
+      "NOME_CAMPO": "3_TRAFFICO_FIX",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo al traffico fisso."
+    },
+    {
+      "NOME_CAMPO": "2_CONTRIBUTI_FIX",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai contributi fissi."
+    },
+    {
+      "NOME_CAMPO": "CAPOGRUPPO",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Capogruppo."
+    },
+    {
+      "NOME_CAMPO": "CF",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Codice Fiscale."
+    },
+    {
+      "NOME_CAMPO": "RAG_SOC",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Ragione sociale."
+    },
+    {
+      "NOME_CAMPO": "AREA_RAC",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Area di raccolta."
+    },
+    {
+      "NOME_CAMPO": "COGN_RAC",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Cognome referente raccolta."
+    },
+    {
+      "NOME_CAMPO": "AREA_MNG",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Area di managing."
+    },
+    {
+      "NOME_CAMPO": "COGN_MNG",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Cognome referente managing."
+    },
+    {
+      "NOME_CAMPO": "STRUTTURA_VENDITA",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Struttura di vendita."
+    },
+    {
+      "NOME_CAMPO": "NOME_VENDITORE",
+      "TIPO": "STRING",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Nome del venditore."
+    },
+    {
+      "NOME_CAMPO": "1_CANONI_FIX",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai canoni fissi."
+    },
+    {
+      "NOME_CAMPO": "1_6_PRODOTTI_ADSL",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai prodotti ADSL."
+    },
+    {
+      "NOME_CAMPO": "1_7_APPLICATION_AND_PLATFORM_AND_VERTICAL",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ad applicazioni, piattaforme e verticali."
+    },
+    {
+      "NOME_CAMPO": "1_7_SECURITY",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla sicurezza."
+    },
+    {
+      "NOME_CAMPO": "1_7_SOLUZIONI_ON_SITE_E_PRODOTTI",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo a soluzioni on-site e prodotti."
+    },
+    {
+      "NOME_CAMPO": "1_8_APPLICATION_AND_PLATFORM_AND_VERTICAL_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ad applicazioni, piattaforme e verticali cloud."
+    },
+    {
+      "NOME_CAMPO": "1_8_CLOUD_SOLUTIONS",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo a soluzioni cloud."
+    },
+    {
+      "NOME_CAMPO": "1_8_INFRASTRUCTURE_CLOUD",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo all'infrastruttura cloud."
+    },
+    {
+      "NOME_CAMPO": "4_7_INFRASTRUCTURE",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo all'infrastruttura."
+    },
+    {
+      "NOME_CAMPO": "4_7_IOT",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo all'IoT."
+    },
+    {
+      "NOME_CAMPO": "4_7_NETWORK_MANAGEMENT",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla gestione della rete."
+    },
+    {
+      "NOME_CAMPO": "4_7_SECURITY",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla sicurezza."
+    },
+    {
+      "NOME_CAMPO": "6_VENDITA_FIX",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alle vendite fix."
+    },
+    {
+      "NOME_CAMPO": "6_7_SECURITY",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alla sicurezza."
+    },
+    {
+      "NOME_CAMPO": "RICAVI_MOB",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo ai ricavi mobile."
+    },
+    {
+      "NOME_CAMPO": "VENDITA_MOB",
+      "TIPO": "FLOAT",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Valore relativo alle vendite mobile."
+    },
+    {
+      "NOME_CAMPO": "partition_date",
+      "TIPO": "DATE",
+      "LUNGHEZZA": null,
+      "DESCRIZIONE": "Data di partizione."
+    }
+  ]
+}

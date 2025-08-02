@@ -1,0 +1,89 @@
+ISTRUZIONI PER LA GENERAZIONE AUTOMATICA DI FILE DI METADATI JSON DA CSV
+
+1. Input:
+    * File CSV (separatore punto e virgola ";")
+    * Documento di testo con specifiche campi (nome campo, formato, descrizione)
+    * NOme del file csv SEMPRE TUTTO MINUSCOLO
+
+2. Output:
+    * File di metadati JSON basato su input_metadata.json
+
+3. Regole e Vincoli:
+    * Nomi campi e entity_logica: SEMPRE in minuscolo.
+    * entity_name: Nome esatto del file CSV di input (.csv) in minuscolo senza alcun suffisso relativo alla data YYYYMMDD (es. non infratel_map_20250127.csv ma infratel_map.csv).
+    * dataset_bigquery: Placeholder "NOME_DATASET_BIGQUERY_DA_INSERIRE" o istruzione per input manuale utente.
+    * data_type_cloud: Formato da valorizzare nel detailcat con tipo dato dal documento specifiche.
+    * Modello JSON: Struttura da input_metadata.json (mastercat e detailcat).
+    * Separatore CSV: mastercat separatore = ";".
+    * Altri campi mastercat: Valori predefiniti da input_metadata.json (salvo specifiche diverse).
+
+4. Processo di Generazione:
+    * Leggi header CSV per nomi campi.
+    * Leggi documento specifiche per formato (data_type_cloud) e descrizione funzionale campi.
+    * Copia input_metadata.json.
+    * Modifica mastercat:
+        * entity_logica: Nome tabella sorgente in minuscolo (da nome file CSV o input).
+        * entity_name: Nome file CSV input.
+        * dataset_bigquery: Placeholder o istruzione input utente.
+    * Modifica detailcat:
+        * Per ogni campo CSV:
+            * Crea oggetto JSON in detailcat.
+            * column_name: Nome campo in minuscolo.
+            * data_type_d: Tipo dato data_type_cloud da specifiche.
+            * functional_name: Descrizione funzionale da specifiche.
+            * Altri campi detailcat: Valori predefiniti da input_metadata.json.
+
+5. Output File Name:
+    * Deriva da nome file CSV input (es. .metadata.json in vece di .csv).
+
+6. Campi Obbligatori e Vincoli Dettagliati:
+    Per ogni campo del JSON di metadati da costruire, ecco i campi obbligatori e i vincoli:
+
+    * areadati: "SMART_INGESTION" - DA VALORIZZARE
+    * ambito: "M" - DA VALORIZZARE
+    * clientela: "Consumer" - DA VALORIZZARE
+    * entity_logica:  - DA VALORIZZARE sempre minuscolo
+    * entity_name:  - DA VALORIZZARE sempre minuscolo, nome esatto del file CSV di input (.csv) in minuscolo senza sufficci aggiuntivi.
+    * mastercat:
+        * path_fe: "/staging/bq_edlgcp_smart/" - lasciare sempre così
+        * path_hdfs:  - DA VALORIZZARE
+        * path_hive:  - DA VALORIZZARE
+        * entity_hive:  - DA VALORIZZARE sempre minuscolo, derivato dal nome del file (es. se il nome del file e' : test_20250127.csv allora entity_hive=test)
+        * frequenza: "UnaTantum" - lasciare sempre così
+        * logica_agg: "Foto" - lasciare sempre così
+        * tipo_flusso: "separatore" - lasciare sempre così
+        * separatore: ";" - lasciare sempre così, SEPARATORE sempre ";"
+        * head: "Y" - valorizzare a Y e nel file la prima riga deve avere il nome dei campi
+        * tail: "N" - lasciare sempre così
+        * delimitatore: "\"" - lasciare sempre così
+        * write_mode: "APPEND" - lasciare sempre così
+        * year_tag_index: "1" - lasciare sempre così
+        * month_tag_index: "1" - lasciare sempre così
+        * day_tag_index: "1" - lasciare sempre così
+        * file_encoding: "UTF-8" - lasciare sempre così
+        * dataset_bigquery: "bq_edlgcp_smart" - DA VALORIZZARE sempre minuscolo. Inserire il nome corretto del dataset BigQuery quando richiesto dal prompt.
+    * detailcat:
+        * column_name:  - DA VALORIZZARE sempre minuscolo
+        * data_type_cloud:  - DA VALORIZZARE. I formati supportati sono: STRING, FLOAT64, INTEGER, DATE. Verranno impostati in base al file di specifiche presente in `field_specifications`. Se il tipo di dato è "stringa", usare "STRING". Se il tipo di dato è "number", usare "FLOAT64".
+
+    Note: I campi non specificati in "DA VALORIZZARE" o "lasciare sempre così" possono mantenere i valori di default del template `input_metadata.json`.
+
+7. Upload e Autorizzazione Processo via Google Cloud Storage (GCS):
+    * Il caricamento su GCS è un passo fondamentale che non solo archivia i file, ma autorizza anche l'avvio delle pipeline di elaborazione (es. Dataflow).
+    * **Coppia di file in `input`**: Il file dati (es. `nome_file_20250101.csv`) e il suo corrispondente file di metadati (`nome_file.metadata.json`) devono essere caricati insieme nella cartella `input` del bucket GCS. La presenza di entrambi i file è un prerequisito per l'avvio del job, che altrimenti non troverebbe il file dati da processare.
+    * **File di autorizzazione in `work`**: Una volta caricato il metadato in `input`, una sua copia viene rinominata in `.metadata.accepted.json` e caricata nella cartella `work`. Questo secondo file agisce come un "semaforo" o un segnale di autorizzazione, indicando al sistema che i file in `input` sono validi e pronti per essere processati.
+    * **Riepilogo Percorsi su GCS**:
+        - `gs://<bucket>/input/nome_file_YYYYMMDD.csv`
+        - `gs://<bucket>/input/nome_file.metadata.json`
+        - `gs://<bucket>/work/nome_file.metadata.accepted.json` (File "trigger")
+
+8. Osservabilità e Monitoraggio della Pipeline
+    * Una volta che il passo `trigger-dag` è stato eseguito con successo, la pipeline di elaborazione dati viene avviata su Google Cloud. È fondamentale monitorare il suo avanzamento per assicurarsi che tutto proceda come previsto.
+    * **Flusso della Pipeline**: La sequenza di esecuzione è la seguente:
+        1.  **Cloud Composer (DAG)**: Il DAG viene attivato e il suo primo compito è lanciare un job Dataflow.
+        2.  **Dataflow**: Il job Dataflow è responsabile di leggere i file (dati e metadati) dalle cartelle `input` e `work` su GCS. Il suo log è il primo punto di controllo per verificare che i file siano stati trovati e interpretati correttamente.
+        3.  **Dataproc**: Se Dataflow completa la sua esecuzione con successo, avvia a sua volta un job Dataproc che esegue la trasformazione e il caricamento finale dei dati.
+    * **Come Monitorare**:
+        - **Log del Job Dataflow**: Accedere alla console di Google Cloud, navigare nella sezione "Dataflow" e trovare il job corrispondente. I log del job mostreranno chiaramente se il file dati e il file di metadati sono stati individuati e se il processo di preparazione per Dataproc è stato avviato. Questo è il punto più critico per la diagnosi di problemi legati ai file.
+    * **Sviluppi Futuri**:
+        - Si sta valutando la possibilità di integrare nel programma la capacità di intercettare e analizzare automaticamente i log di Dataflow per fornire un feedback diretto sullo stato della pipeline senza dover lasciare la console del programma.

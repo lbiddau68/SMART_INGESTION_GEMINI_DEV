@@ -1,0 +1,8 @@
+provincia Type: string. Length: 256 
+comune Type: string. Length: 256 
+codice_istat_comune Type: string. Length: 256 
+indirizzo_totale Type: string. Length: 256 
+vel Type: string. Length: 256 
+fttc Type: string. Length: 256 
+flag_fonte Type: string. Length: 256 
+egon Type: string. Length: 256 
